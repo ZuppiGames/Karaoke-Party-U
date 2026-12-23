@@ -62,6 +62,20 @@ your SD card. Nothing is uploaded.
 With devkitPro installed: `make check`, then `make package`. Release builds use the container
 `devkitpro/devkitppc@sha256:04bab308c032848c1ca5a09c02b4aaa4d505efd7996aab05b9a4eb15231b2868`.
 
+## Acknowledgements
+
+Karaoke Party U builds upon the work of the [UltraStar Deluxe](https://github.com/UltraStar-Deluxe/USDX) project and the wider UltraStar community.
+
+We would like to thank the original developers, contributors and maintainers for their work on open-source karaoke software and the UltraStar song format.
+
+Our goal is to bring that karaoke experience to the Nintendo Wii U, allowing families and friends to enjoy singing together.
+
+Karaoke Party U is independently developed and maintained by Zuppi Games. It is not an official UltraStar Deluxe release.
+
+Full upstream credits, copyright notices and licence information are included in this repository.
+
+Thank you to the open-source and Wii U homebrew communities for making projects like ours possible.
+
 ## Contributing
 
 Bug reports, translations and code are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
