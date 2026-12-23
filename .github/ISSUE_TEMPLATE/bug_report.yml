@@ -1,0 +1,39 @@
+name: Bug report
+description: Something in Karaoke Party U does not work
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This tracker is for Karaoke Party U only. Please do not take problems with this game to UltraStar Deluxe, devkitPro or Aroma.
+
+        Check `TROUBLESHOOTING.md` and the existing issues first. Do not attach songs, Mii pictures, real names or your network address.
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Shown in Settings.
+    validations:
+      required: true
+  - type: input
+    id: aroma
+    attributes:
+      label: Aroma and console firmware versions
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Step by step.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log files
+      description: diagnostics.log and previous.log from wiiu/apps/karaoke-party-u/. Read them before sharing.

@@ -1,0 +1,245 @@
+# Provisional translation, not yet checked by a native speaker.
+Library	Titres
+Queue	File
+Singers	Chanteurs
+Audio	Audio
+Get ready!	Préparez-vous !
+Check the microphones	Vérifiez les micros
+Paused	En pause
+Great singing!	Bravo !
+On stage	Sur scène
+Up next: %s	À suivre : %s
+Pick a song	Choisissez un titre
+Then sing your heart out	Puis chantez à pleine voix
+Start	Lancer
+Pause	Pause
+Resume	Reprendre
+Get ready	Préparez-vous
+Next	Suivant
+Removed	Supprimé
+Not on SD	Pas sur SD
+Skip	Passer
+Stop	Arrêter
+Done	OK
+Menu	Menu
+On SD	Sur SD
+Retry	Réessayer
+Looking for songs...	Recherche des titres...
+The queue is empty	La file est vide
+No songs yet	Aucun titre pour l'instant
+No songs match	Aucun titre trouvé
+Add songs from the Library tab	Ajoutez des titres depuis Titres
+Settings: Songs and storage shows where to put them	Réglages : « Titres et stockage » indique où les mettre
+Try another search	Essayez une autre recherche
+Clear	Effacer
+Space	Espace
+Delete	Suppr.
+Shift	Maj
+Search songs or artists	Chercher un titre ou artiste
+Refreshing songs...	Actualisation...
+%d song	%d titre
+%d songs	%d titres
+Queue full	File pleine
+Add to queue	Ajouter à la file
+Nothing queued yet	Rien dans la file
+Up next: %d song	À suivre : %d titre
+Up next: %d songs	À suivre : %d titres
+Songs play from the top	Lecture de haut en bas
+Edit singers	Modifier les chanteurs
+Gain %dx   %s	Gain %dx   %s
+No signal	Aucun signal
+Mic off	Micro coupé
+ON STAGE	SUR SCÈNE
+UP NEXT	À SUIVRE
+Who's ready to sing?	Qui chante ?
+Tap a face to choose a Mii or guest	Touchez un visage : Mii ou invité
+Two turns	Chacun son tour
+Sing together	Ensemble
+Player %d	Joueur %d
+Singer %d	Chanteur %d
+Back	Retour
+  (muted)	  (muet)
+Voice volume	Volume de la voix
+Reverb	Réverb
+Auto-Tune	Auto-Tune
+A roomy echo on this voice	Un écho ample sur cette voix
+Nudges notes toward the tune	Rapproche les notes de la mélodie
+On	Oui
+Off	Non
+Music	Musique
+TV vocals	Voix sur la TV
+Turn off	Désactiver
+Turn on	Activer
+No microphone	Pas de micro
+Unmute	Rétablir
+Mute	Couper
+Effects	Effets
+Song previews	Extraits des titres
+Video on the next song	Vidéo au prochain titre
+Background video	Vidéo de fond
+Note labels on TV	Noms des notes sur la TV
+Song library	Bibliothèque
+%d songs   %s	%d titres   %s
+SD card	Carte SD
+Refreshing...	Actualisation...
+Refresh catalogue	Actualiser
+Microphones	Micros
+Find mics	Chercher
+Setup	Configuration
+Songs and storage	Stockage
+Guide and language	Guide
+Miis %d    Audio: late %u, starved %u	Mii %d    Audio : retards %u, vides %u
+Buttons: ZL/ZR tabs, X add, Y preview	ZL/ZR onglets, X ajouter, Y extrait
+Main menu	Menu principal
+Sing	Chanter
+Party	Fête
+Options	Options
+Exit	Quitter
+Pick a song and go	Choisir et chanter
+Take turns, compare	Chacun son tour
+Settings and mics	Réglages et micros
+Back to Wii U	Retour à la Wii U
+Family karaoke	Karaoké en famille
+Who's singing?	Qui chante ?
+%d of %d	%d sur %d
+Miis (%d)	Mii (%d)
+Guests	Invités
+More	Plus
+Difficulty	Difficulté
+Easy	Facile
+Medium	Moyen
+Hard	Difficile
+Microphone	Micro
+Tap to add	Toucher
+Full	Complet
+Choose a singer on the left	Choisissez à gauche
+No microphone available	Aucun micro libre
+Microphone *	Micro *
+Mic %s	Micro %s
+Reconnect	Reconnecter
+This song was removed	Ce titre a été supprimé
+Connect a microphone	Branchez un micro
+Tap a Mii or guest to begin	Touchez un Mii ou un invité
+Tap a mic to reassign	Touchez un micro pour changer
+Tap difficulty or mic to change	Touchez niveau ou micro
+Cancel	Annuler
+Save changes	Enregistrer
+Choose singer %d	Choisir le chanteur %d
+Console Miis (%d)	Mii de la console (%d)
+Console Miis (%d)  -  %d/%d	Mii de la console (%d)  -  %d/%d
+No console Miis found. Choose Guests.	Aucun Mii. Choisissez Invités.
+Select	Choisir
+Selected	Choisi
+Swap with singer %d	Échanger avec %d
+Tap a name or face to choose	Touchez un nom ou un visage
+Choose your duet parts	Choisissez vos parties
+Not singing	Ne chante pas
+Start duet	Lancer le duo
+Tone deaf	Casserole
+Amateur	Amateur
+Wannabe	Apprenti
+Hopeful	Espoir
+Rising star	Étoile montante
+Lead singer	Voix principale
+Superstar	Superstar
+Megastar	Mégastar
+Miss	Raté
+Poor	Faible
+Good!	Bien !
+Excellent!	Excellent !
+Unavailable	Indisponible
+Waiting for SD	En attente de la SD
+Up next	À suivre
++%d more	+%d autres
+Nothing else queued	Rien d'autre
+Add songs on the GamePad	Ajoutez sur le GamePad
+Choose on the GamePad	Choisissez sur le GamePad
+Choose your song	Choisissez votre titre
+Choose a song on the GamePad	Choisissez un titre sur le GamePad
+Coming up	Bientôt
+Start on the GamePad	Lancez sur le GamePad
+Choose duet parts on the GamePad	Choisissez les parties sur le GamePad
+Warm up those voices	Échauffez vos voix
+Waiting for microphones	En attente des micros
+%d in a row!	%d d'affilée !
+Score	Score
+New best!	Record !
+Best	Record
+%s  -  Rank %d  -  %d plays	%s  -  Rang %d  -  %d essais
+Score unavailable	Score indisponible
+Guest session	Invité
+Notes	Notes
+Golden notes	Notes dorées
+Line bonus	Bonus de ligne
+Results	Résultats
+1st	1er
+2nd	2e
+3rd	3e
+4th	4e
+Next turn:  %s	Au tour de :  %s
+Starting in %d	Départ dans %d
+Follow the steps on the GamePad	Suivez les étapes sur le GamePad
+Press A on the GamePad to carry on	Appuyez sur A pour continuer
+Getting started	Pour commencer
+Storage and network	Stockage et réseau
+Could not save settings	Échec de l'enregistrement
+Choose your language	Choisissez la langue
+Welcome!	Bienvenue !
+Your songs	Vos titres
+Ready to sing	Prêt à chanter
+Hi! I am your microphone mascot.	Salut ! Je suis votre mascotte micro.
+Sing along to your own songs, alone or together.	Chantez vos titres, seul ou à plusieurs.
+This game comes without songs.	Le jeu ne contient aucun titre.
+Put one folder per song, with its chart and music, in:	Un dossier par titre (partition et musique) dans :
+Songs found: %d	Titres trouvés : %d
+Choose another folder	Choisir un autre dossier
+Network library (optional)	Bibliothèque réseau (option)
+Plug USB microphones into the console.	Branchez des micros USB sur la console.
+The GamePad microphone also works.	Le micro du GamePad fonctionne aussi.
+USB microphone inputs: %d	Entrées micro USB : %d
+Pick a song, choose your singers and press Start.	Choisissez un titre, les chanteurs, puis Lancer.
+You can open this guide again from Settings.	Ce guide reste dans les réglages.
+Let's sing!	Chantons !
+Songs folder	Dossier des titres
+Choose folder	Choisir
+Network library	Bibliothèque réseau
+Server address	Adresse du serveur
+Not set	Non définie
+Change address	Modifier
+Download space on SD	Espace de téléchargement
+Change size	Modifier la taille
+Use only a home network you trust.	Uniquement sur un réseau domestique sûr.
+Choose your songs folder	Choisissez le dossier
+No folders in here	Aucun dossier ici
+Use this folder	Utiliser ce dossier
+Example: http://address:8080/music (home network only)	Exemple : http://adresse:8080/music (réseau local)
+Use http:// and a home network address	Utilisez http:// et une adresse locale
+%d added   %d updated   %d removed	%d ajoutés   %d modifiés   %d retirés
+Scan failed - check SD or library size	Échec de la recherche - vérifiez la SD
+Cache full - check queue or limit	Cache plein - vérifiez la file ou la limite
+Download failed - Refresh to retry	Échec - actualisez pour réessayer
+NAS online	NAS en ligne
+NAS offline	NAS hors ligne
+Check NAS	Vérifiez le NAS
+NAS cached	NAS (cache)
+Scanning   %d folders	Analyse   %d dossiers
+Cover	Pochette
+Caching	Copie
+Library worker unavailable	Bibliothèque indisponible
+Check microphones on Singers	Vérifiez les micros dans Chanteurs
+Check mics in Queue / Edit	Vérifiez les micros dans la file
+Finding songs...	Recherche des titres...
+Loading preview...	Chargement de l'extrait...
+Preview unavailable. Press B to return.	Extrait indisponible. B pour revenir.
+SD history write failed	Historique non enregistré
+SD profile write failed	Profil non enregistré
+Loading song...	Chargement du titre...
+Audio not found: *	Audio introuvable : *
+Guest 1	Invité 1
+Guest 2	Invité 2
+Guest 3	Invité 3
+Guest 4	Invité 4
+No notes found in *	Aucune note dans *
+Invalid BPM in *	BPM non valide dans *
+Invalid or oversized chart	Partition non valide ou trop grande
+Touch a tile, or use Left / Right and A	Touchez une case, ou Gauche/Droite et A

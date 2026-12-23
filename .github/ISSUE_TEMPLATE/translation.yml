@@ -1,0 +1,34 @@
+name: Translation contribution
+description: Correct a translation or offer a new language
+title: "[Translation] "
+body:
+  - type: markdown
+    attributes:
+      value: See the Translations section of `CONTRIBUTING.md` for the file format.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: dropdown
+    id: native
+    attributes:
+      label: Are you a native speaker?
+      options: ["Yes", "No, but fluent", "No"]
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: Changes
+      description: One line each, the English text, then your translation.
+    validations:
+      required: true
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: Licence
+      options:
+        - label: I wrote these translations, or may license them, and offer them under GPL-2.0-or-later.
+          required: true

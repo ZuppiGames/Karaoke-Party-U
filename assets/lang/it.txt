@@ -1,0 +1,245 @@
+# Provisional translation, not yet checked by a native speaker.
+Library	Brani
+Queue	Coda
+Singers	Cantanti
+Audio	Audio
+Get ready!	Pronti!
+Check the microphones	Controlla i microfoni
+Paused	In pausa
+Great singing!	Che voce!
+On stage	Sul palco
+Up next: %s	Prossimo: %s
+Pick a song	Scegli un brano
+Then sing your heart out	E canta a squarciagola
+Start	Avvia
+Pause	Pausa
+Resume	Riprendi
+Get ready	Pronti
+Next	Avanti
+Removed	Rimosso
+Not on SD	Non su SD
+Skip	Salta
+Stop	Stop
+Done	Fine
+Menu	Menu
+On SD	Su SD
+Retry	Riprova
+Looking for songs...	Ricerca brani...
+The queue is empty	La coda è vuota
+No songs yet	Ancora nessun brano
+No songs match	Nessun risultato
+Add songs from the Library tab	Aggiungi brani dalla scheda Brani
+Settings: Songs and storage shows where to put them	Opzioni: «Brani e memoria» mostra dove metterli
+Try another search	Prova un'altra ricerca
+Clear	Svuota
+Space	Spazio
+Delete	Cancella
+Shift	Maiusc
+Search songs or artists	Cerca brani o artisti
+Refreshing songs...	Aggiornamento...
+%d song	%d brano
+%d songs	%d brani
+Queue full	Coda piena
+Add to queue	Metti in coda
+Nothing queued yet	Coda vuota
+Up next: %d song	In arrivo: %d brano
+Up next: %d songs	In arrivo: %d brani
+Songs play from the top	Dall'alto in basso
+Edit singers	Modifica cantanti
+Gain %dx   %s	Guadagno %dx   %s
+No signal	Nessun segnale
+Mic off	Microfono off
+ON STAGE	SUL PALCO
+UP NEXT	PROSSIMI
+Who's ready to sing?	Chi canta?
+Tap a face to choose a Mii or guest	Tocca un volto: Mii o ospite
+Two turns	A turni
+Sing together	Insieme
+Player %d	Giocatore %d
+Singer %d	Cantante %d
+Back	Indietro
+  (muted)	  (muto)
+Voice volume	Volume voce
+Reverb	Riverbero
+Auto-Tune	Intonazione
+A roomy echo on this voice	Un'eco ampia su questa voce
+Nudges notes toward the tune	Avvicina le note alla melodia
+On	Sì
+Off	No
+Music	Musica
+TV vocals	Voci sulla TV
+Turn off	Disattiva
+Turn on	Attiva
+No microphone	Nessun microfono
+Unmute	Riattiva
+Mute	Muto
+Effects	Effetti
+Song previews	Anteprime brani
+Video on the next song	Video dal prossimo brano
+Background video	Video di sfondo
+Note labels on TV	Nomi delle note in TV
+Song library	Libreria
+%d songs   %s	%d brani   %s
+SD card	Scheda SD
+Refreshing...	Aggiorno...
+Refresh catalogue	Aggiorna elenco
+Microphones	Microfoni
+Find mics	Cerca
+Setup	Configurazione
+Songs and storage	Memoria
+Guide and language	Guida
+Miis %d    Audio: late %u, starved %u	Mii %d    Audio: ritardi %u, vuoti %u
+Buttons: ZL/ZR tabs, X add, Y preview	ZL/ZR schede, X aggiungi, Y anteprima
+Main menu	Menu principale
+Sing	Canta
+Party	Festa
+Options	Opzioni
+Exit	Esci
+Pick a song and go	Scegli e vai
+Take turns, compare	A turni, a confronto
+Settings and mics	Opzioni e microfoni
+Back to Wii U	Torna a Wii U
+Family karaoke	Karaoke in famiglia
+Who's singing?	Chi canta?
+%d of %d	%d di %d
+Miis (%d)	Mii (%d)
+Guests	Ospiti
+More	Altri
+Difficulty	Difficoltà
+Easy	Facile
+Medium	Medio
+Hard	Difficile
+Microphone	Microfono
+Tap to add	Tocca
+Full	Pieno
+Choose a singer on the left	Scegli a sinistra
+No microphone available	Nessun microfono libero
+Microphone *	Microfono *
+Mic %s	Mic %s
+Reconnect	Ricollega
+This song was removed	Questo brano è stato rimosso
+Connect a microphone	Collega un microfono
+Tap a Mii or guest to begin	Tocca un Mii o un ospite
+Tap a mic to reassign	Tocca un microfono per cambiare
+Tap difficulty or mic to change	Tocca livello o microfono
+Cancel	Annulla
+Save changes	Salva
+Choose singer %d	Scegli cantante %d
+Console Miis (%d)	Mii della console (%d)
+Console Miis (%d)  -  %d/%d	Mii della console (%d)  -  %d/%d
+No console Miis found. Choose Guests.	Nessun Mii. Scegli Ospiti.
+Select	Scegli
+Selected	Scelto
+Swap with singer %d	Scambia con %d
+Tap a name or face to choose	Tocca un nome o un volto
+Choose your duet parts	Scegliete le parti
+Not singing	Non canta
+Start duet	Avvia duetto
+Tone deaf	Stonato
+Amateur	Dilettante
+Wannabe	Aspirante
+Hopeful	Promessa
+Rising star	Stella nascente
+Lead singer	Voce solista
+Superstar	Superstar
+Megastar	Megastar
+Miss	Mancato
+Poor	Scarso
+Good!	Bene!
+Excellent!	Ottimo!
+Unavailable	Non disponibile
+Waiting for SD	In attesa della SD
+Up next	A seguire
++%d more	+%d altri
+Nothing else queued	Nient'altro in coda
+Add songs on the GamePad	Aggiungi dal GamePad
+Choose on the GamePad	Scegli sul GamePad
+Choose your song	Scegli il brano
+Choose a song on the GamePad	Scegli un brano sul GamePad
+Coming up	In arrivo
+Start on the GamePad	Avvia dal GamePad
+Choose duet parts on the GamePad	Scegliete le parti sul GamePad
+Warm up those voices	Scaldate le voci
+Waiting for microphones	In attesa dei microfoni
+%d in a row!	%d di fila!
+Score	Punti
+New best!	Record!
+Best	Record
+%s  -  Rank %d  -  %d plays	%s  -  Posto %d  -  %d volte
+Score unavailable	Punteggio non disponibile
+Guest session	Ospite
+Notes	Note
+Golden notes	Note d'oro
+Line bonus	Bonus riga
+Results	Risultati
+1st	1º
+2nd	2º
+3rd	3º
+4th	4º
+Next turn:  %s	Tocca a:  %s
+Starting in %d	Via tra %d
+Follow the steps on the GamePad	Segui i passaggi sul GamePad
+Press A on the GamePad to carry on	Premi A per continuare
+Getting started	Per iniziare
+Storage and network	Memoria e rete
+Could not save settings	Salvataggio non riuscito
+Choose your language	Scegli la lingua
+Welcome!	Benvenuti!
+Your songs	I tuoi brani
+Ready to sing	Pronti a cantare
+Hi! I am your microphone mascot.	Ciao! Sono la tua mascotte microfono.
+Sing along to your own songs, alone or together.	Canta i tuoi brani, da solo o insieme.
+This game comes without songs.	Il gioco non include brani.
+Put one folder per song, with its chart and music, in:	Una cartella per brano (testo e musica) in:
+Songs found: %d	Brani trovati: %d
+Choose another folder	Scegli un'altra cartella
+Network library (optional)	Libreria di rete (facoltativa)
+Plug USB microphones into the console.	Collega microfoni USB alla console.
+The GamePad microphone also works.	Va bene anche il microfono del GamePad.
+USB microphone inputs: %d	Ingressi microfono USB: %d
+Pick a song, choose your singers and press Start.	Scegli brano e cantanti, poi Avvia.
+You can open this guide again from Settings.	La guida resta nelle opzioni.
+Let's sing!	Cantiamo!
+Songs folder	Cartella dei brani
+Choose folder	Scegli cartella
+Network library	Libreria di rete
+Server address	Indirizzo del server
+Not set	Non impostato
+Change address	Cambia indirizzo
+Download space on SD	Spazio per i download
+Change size	Cambia spazio
+Use only a home network you trust.	Usalo solo in una rete domestica fidata.
+Choose your songs folder	Scegli la cartella
+No folders in here	Nessuna cartella
+Use this folder	Usa questa cartella
+Example: http://address:8080/music (home network only)	Esempio: http://indirizzo:8080/music (rete locale)
+Use http:// and a home network address	Usa http:// e un indirizzo locale
+%d added   %d updated   %d removed	%d nuovi   %d aggiornati   %d rimossi
+Scan failed - check SD or library size	Ricerca fallita - controlla la SD
+Cache full - check queue or limit	Cache piena - controlla coda o limite
+Download failed - Refresh to retry	Download fallito - aggiorna
+NAS online	NAS online
+NAS offline	NAS offline
+Check NAS	Controlla il NAS
+NAS cached	NAS in cache
+Scanning   %d folders	Scansione   %d cartelle
+Cover	Copertina
+Caching	Copia
+Library worker unavailable	Libreria non disponibile
+Check microphones on Singers	Controlla i microfoni in Cantanti
+Check mics in Queue / Edit	Controlla i microfoni nella coda
+Finding songs...	Ricerca brani...
+Loading preview...	Carico l'anteprima...
+Preview unavailable. Press B to return.	Anteprima non disponibile. Premi B.
+SD history write failed	Cronologia non salvata
+SD profile write failed	Profilo non salvato
+Loading song...	Carico il brano...
+Audio not found: *	Audio mancante: *
+Guest 1	Ospite 1
+Guest 2	Ospite 2
+Guest 3	Ospite 3
+Guest 4	Ospite 4
+No notes found in *	Nessuna nota in *
+Invalid BPM in *	BPM non valido in *
+Invalid or oversized chart	File del brano non valido o troppo grande
+Touch a tile, or use Left / Right and A	Tocca un riquadro, o Sinistra/Destra e A

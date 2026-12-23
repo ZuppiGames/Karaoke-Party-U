@@ -1,0 +1,245 @@
+# Provisional translation, not yet checked by a native speaker.
+Library	Lieder
+Queue	Liste
+Singers	Sänger
+Audio	Ton
+Get ready!	Macht euch bereit!
+Check the microphones	Mikrofone prüfen
+Paused	Pause
+Great singing!	Toll gesungen!
+On stage	Auf der Bühne
+Up next: %s	Als Nächstes: %s
+Pick a song	Wähle ein Lied
+Then sing your heart out	Dann sing aus voller Kehle
+Start	Start
+Pause	Pause
+Resume	Weiter
+Get ready	Bereit
+Next	Weiter
+Removed	Entfernt
+Not on SD	Nicht auf SD
+Skip	Skip
+Stop	Stopp
+Done	Fertig
+Menu	Menü
+On SD	Auf SD
+Retry	Erneut
+Looking for songs...	Lieder werden gesucht ...
+The queue is empty	Die Liste ist leer
+No songs yet	Noch keine Lieder
+No songs match	Keine passenden Lieder
+Add songs from the Library tab	Füge Lieder unter „Lieder“ hinzu
+Settings: Songs and storage shows where to put them	Einstellungen: „Lieder und Speicher“ zeigt den Ort
+Try another search	Andere Suche probieren
+Clear	Leeren
+Space	Leerzeichen
+Delete	Löschen
+Shift	Umschalt
+Search songs or artists	Lied oder Künstler suchen
+Refreshing songs...	Wird aktualisiert ...
+%d song	%d Lied
+%d songs	%d Lieder
+Queue full	Liste voll
+Add to queue	Vormerken
+Nothing queued yet	Noch nichts vorgemerkt
+Up next: %d song	Als Nächstes: %d Lied
+Up next: %d songs	Als Nächstes: %d Lieder
+Songs play from the top	Von oben nach unten
+Edit singers	Sänger ändern
+Gain %dx   %s	Pegel %dx   %s
+No signal	Kein Signal
+Mic off	Mikro aus
+ON STAGE	BÜHNE
+UP NEXT	GLEICH
+Who's ready to sing?	Wer will singen?
+Tap a face to choose a Mii or guest	Gesicht antippen: Mii oder Gast
+Two turns	Abwechselnd
+Sing together	Zusammen
+Player %d	Spieler %d
+Singer %d	Sänger %d
+Back	Zurück
+  (muted)	  (stumm)
+Voice volume	Stimmlautstärke
+Reverb	Hall
+Auto-Tune	Auto-Tune
+A roomy echo on this voice	Räumliches Echo für diese Stimme
+Nudges notes toward the tune	Zieht Töne zur Melodie
+On	An
+Off	Aus
+Music	Musik
+TV vocals	Stimmen am TV
+Turn off	Ausschalten
+Turn on	Einschalten
+No microphone	Kein Mikrofon
+Unmute	Laut
+Mute	Stumm
+Effects	Effekte
+Song previews	Hörproben
+Video on the next song	Video ab nächstem Lied
+Background video	Hintergrundvideo
+Note labels on TV	Notennamen am TV
+Song library	Liedersammlung
+%d songs   %s	%d Lieder   %s
+SD card	SD-Karte
+Refreshing...	Lädt ...
+Refresh catalogue	Neu einlesen
+Microphones	Mikrofone
+Find mics	Suchen
+Setup	Einrichtung
+Songs and storage	Speicher
+Guide and language	Hilfe
+Miis %d    Audio: late %u, starved %u	Miis %d    Ton: spät %u, leer %u
+Buttons: ZL/ZR tabs, X add, Y preview	ZL/ZR Seiten, X Vormerken, Y Hörprobe
+Main menu	Hauptmenü
+Sing	Singen
+Party	Party
+Options	Optionen
+Exit	Beenden
+Pick a song and go	Lied wählen, los
+Take turns, compare	Abwechseln, vergleichen
+Settings and mics	Einstellungen, Mikros
+Back to Wii U	Zurück zum Wii U
+Family karaoke	Familien-Karaoke
+Who's singing?	Wer singt?
+%d of %d	%d von %d
+Miis (%d)	Miis (%d)
+Guests	Gäste
+More	Mehr
+Difficulty	Schwierigkeit
+Easy	Leicht
+Medium	Mittel
+Hard	Schwer
+Microphone	Mikrofon
+Tap to add	Antippen
+Full	Voll
+Choose a singer on the left	Links jemanden wählen
+No microphone available	Kein Mikrofon frei
+Microphone *	Mikrofon *
+Mic %s	Mikro %s
+Reconnect	Neu verbinden
+This song was removed	Lied wurde entfernt
+Connect a microphone	Mikrofon anschließen
+Tap a Mii or guest to begin	Mii oder Gast antippen
+Tap a mic to reassign	Mikro antippen zum Zuweisen
+Tap difficulty or mic to change	Schwierigkeit/Mikro antippen
+Cancel	Abbrechen
+Save changes	Speichern
+Choose singer %d	Sänger %d wählen
+Console Miis (%d)	Konsolen-Miis (%d)
+Console Miis (%d)  -  %d/%d	Konsolen-Miis (%d)  -  %d/%d
+No console Miis found. Choose Guests.	Keine Miis gefunden. Gäste wählen.
+Select	Wählen
+Selected	Gewählt
+Swap with singer %d	Mit Sänger %d tauschen
+Tap a name or face to choose	Name oder Gesicht antippen
+Choose your duet parts	Duettstimmen wählen
+Not singing	Singt nicht
+Start duet	Duett starten
+Tone deaf	Unmusikalisch
+Amateur	Amateur
+Wannabe	Möchtegern
+Hopeful	Talent
+Rising star	Aufsteiger
+Lead singer	Frontstimme
+Superstar	Superstar
+Megastar	Megastar
+Miss	Daneben
+Poor	Schwach
+Good!	Gut!
+Excellent!	Klasse!
+Unavailable	Nicht verfügbar
+Waiting for SD	Wartet auf SD
+Up next	Als Nächstes
++%d more	+%d weitere
+Nothing else queued	Sonst nichts vorgemerkt
+Add songs on the GamePad	Am GamePad vormerken
+Choose on the GamePad	Am GamePad wählen
+Choose your song	Wähle dein Lied
+Choose a song on the GamePad	Lied am GamePad wählen
+Coming up	Gleich geht's los
+Start on the GamePad	Am GamePad starten
+Choose duet parts on the GamePad	Duettstimmen am GamePad wählen
+Warm up those voices	Stimmen aufwärmen
+Waiting for microphones	Warte auf Mikrofone
+%d in a row!	%d in Folge!
+Score	Punkte
+New best!	Neuer Rekord!
+Best	Rekord
+%s  -  Rank %d  -  %d plays	%s  -  Platz %d  -  %d-mal
+Score unavailable	Keine Wertung
+Guest session	Gast
+Notes	Noten
+Golden notes	Goldnoten
+Line bonus	Zeilenbonus
+Results	Ergebnis
+1st	1.
+2nd	2.
+3rd	3.
+4th	4.
+Next turn:  %s	Als Nächstes:  %s
+Starting in %d	Start in %d
+Follow the steps on the GamePad	Folge den Schritten am GamePad
+Press A on the GamePad to carry on	Mit A am GamePad weiter
+Getting started	Erste Schritte
+Storage and network	Speicher und Netzwerk
+Could not save settings	Speichern fehlgeschlagen
+Choose your language	Sprache wählen
+Welcome!	Willkommen!
+Your songs	Deine Lieder
+Ready to sing	Bereit zum Singen
+Hi! I am your microphone mascot.	Hallo! Ich bin dein Mikrofon-Maskottchen.
+Sing along to your own songs, alone or together.	Sing deine eigenen Lieder, allein oder zusammen.
+This game comes without songs.	Das Spiel enthält keine Lieder.
+Put one folder per song, with its chart and music, in:	Pro Lied ein Ordner mit Notendatei und Musik in:
+Songs found: %d	Gefundene Lieder: %d
+Choose another folder	Anderen Ordner wählen
+Network library (optional)	Netzwerksammlung (optional)
+Plug USB microphones into the console.	USB-Mikrofone an die Konsole anschließen.
+The GamePad microphone also works.	Das GamePad-Mikrofon geht auch.
+USB microphone inputs: %d	USB-Mikrofoneingänge: %d
+Pick a song, choose your singers and press Start.	Lied und Sänger wählen, dann Start.
+You can open this guide again from Settings.	Diese Hilfe steht in den Einstellungen.
+Let's sing!	Los geht's!
+Songs folder	Lieder-Ordner
+Choose folder	Ordner wählen
+Network library	Netzwerksammlung
+Server address	Serveradresse
+Not set	Nicht festgelegt
+Change address	Adresse ändern
+Download space on SD	Speicher für Downloads
+Change size	Größe ändern
+Use only a home network you trust.	Nur im vertrauten Heimnetz nutzen.
+Choose your songs folder	Lieder-Ordner wählen
+No folders in here	Keine Ordner
+Use this folder	Diesen Ordner nutzen
+Example: http://address:8080/music (home network only)	Beispiel: http://adresse:8080/music (Heimnetz)
+Use http:// and a home network address	http:// und eine Heimnetz-Adresse nutzen
+%d added   %d updated   %d removed	%d neu   %d geändert   %d entfernt
+Scan failed - check SD or library size	Suche fehlgeschlagen - SD prüfen
+Cache full - check queue or limit	Speicher voll - Liste oder Limit prüfen
+Download failed - Refresh to retry	Download fehlgeschlagen - neu einlesen
+NAS online	NAS online
+NAS offline	NAS offline
+Check NAS	NAS prüfen
+NAS cached	NAS (Kopie)
+Scanning   %d folders	Durchsuche   %d Ordner
+Cover	Cover
+Caching	Lade
+Library worker unavailable	Bibliothek nicht verfügbar
+Check microphones on Singers	Mikrofone unter „Sänger“ prüfen
+Check mics in Queue / Edit	Mikros unter Liste / Ändern prüfen
+Finding songs...	Lieder werden gesucht ...
+Loading preview...	Hörprobe lädt ...
+Preview unavailable. Press B to return.	Keine Hörprobe. Zurück mit B.
+SD history write failed	Verlauf nicht gespeichert
+SD profile write failed	Profil nicht gespeichert
+Loading song...	Lied wird geladen ...
+Audio not found: *	Audiodatei fehlt: *
+Guest 1	Gast 1
+Guest 2	Gast 2
+Guest 3	Gast 3
+Guest 4	Gast 4
+No notes found in *	Keine Noten in *
+Invalid BPM in *	Ungültige BPM in *
+Invalid or oversized chart	Notendatei ungültig oder zu groß
+Touch a tile, or use Left / Right and A	Kachel antippen oder Links/Rechts und A

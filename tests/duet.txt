@@ -1,0 +1,29 @@
+#TITLE:Two Voices
+#ARTIST:Zuppi
+#BPM:120
+#GAP:2000
+#MP3:scale.wav
+#DUETSINGERP1:Melody
+#DUETSINGERP2:Harmony
+P1
+: 0 15 0 Do 
+: 16 15 2 Re 
+: 32 15 4 Mi 
+: 48 15 5 Fa
+- 63
+: 64 15 7 Sol 
+: 80 15 5 Fa 
+: 96 15 4 Mi 
+: 112 14 0 Do
+- 127
+P2
+: 0 30 4 Mi 
+: 32 15 7 Sol 
+: 48 15 9 La
+- 63
+: 64 15 11 Ti 
+: 80 15 9 La 
+: 96 15 7 Sol 
+: 112 14 4 Mi
+- 127
+E

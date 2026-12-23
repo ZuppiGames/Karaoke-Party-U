@@ -1,0 +1,245 @@
+# Provisional translation, not yet checked by a native speaker.
+Library	Canciones
+Queue	Cola
+Singers	Cantantes
+Audio	Audio
+Get ready!	¡Preparados!
+Check the microphones	Revisa los micrófonos
+Paused	En pausa
+Great singing!	¡Qué bien cantado!
+On stage	En escena
+Up next: %s	A continuación: %s
+Pick a song	Elige una canción
+Then sing your heart out	Y canta a pleno pulmón
+Start	Empezar
+Pause	Pausa
+Resume	Seguir
+Get ready	Preparados
+Next	Siguiente
+Removed	Eliminada
+Not on SD	No está en SD
+Skip	Saltar
+Stop	Parar
+Done	Listo
+Menu	Menú
+On SD	En SD
+Retry	Reintentar
+Looking for songs...	Buscando canciones...
+The queue is empty	La cola está vacía
+No songs yet	Aún no hay canciones
+No songs match	Ninguna coincide
+Add songs from the Library tab	Añade desde Canciones
+Settings: Songs and storage shows where to put them	Ajustes: «Canciones y almacenamiento» indica dónde
+Try another search	Prueba otra búsqueda
+Clear	Borrar todo
+Space	Espacio
+Delete	Borrar
+Shift	Mayús
+Search songs or artists	Buscar canción o artista
+Refreshing songs...	Actualizando...
+%d song	%d canción
+%d songs	%d canciones
+Queue full	Cola llena
+Add to queue	Añadir a la cola
+Nothing queued yet	Nada en la cola
+Up next: %d song	Pendiente: %d canción
+Up next: %d songs	Pendientes: %d canciones
+Songs play from the top	Suenan de arriba abajo
+Edit singers	Cambiar cantantes
+Gain %dx   %s	Ganancia %dx   %s
+No signal	Sin señal
+Mic off	Sin micro
+ON STAGE	EN ESCENA
+UP NEXT	SIGUIENTE
+Who's ready to sing?	¿Quién canta?
+Tap a face to choose a Mii or guest	Toca una cara: Mii o invitado
+Two turns	Por turnos
+Sing together	Juntos
+Player %d	Jugador %d
+Singer %d	Cantante %d
+Back	Atrás
+  (muted)	  (silenciado)
+Voice volume	Volumen de voz
+Reverb	Reverberación
+Auto-Tune	Autoafinación
+A roomy echo on this voice	Un eco amplio en esta voz
+Nudges notes toward the tune	Acerca las notas a la melodía
+On	Sí
+Off	No
+Music	Música
+TV vocals	Voces en TV
+Turn off	Apagar
+Turn on	Encender
+No microphone	Sin micrófono
+Unmute	Activar voz
+Mute	Silenciar
+Effects	Efectos
+Song previews	Muestras de canciones
+Video on the next song	Vídeo desde la próxima
+Background video	Vídeo de fondo
+Note labels on TV	Nombres de notas en TV
+Song library	Biblioteca
+%d songs   %s	%d canciones   %s
+SD card	Tarjeta SD
+Refreshing...	Actualizando...
+Refresh catalogue	Actualizar lista
+Microphones	Micrófonos
+Find mics	Buscar
+Setup	Configuración
+Songs and storage	Canciones
+Guide and language	Guía
+Miis %d    Audio: late %u, starved %u	Mii %d    Audio: tarde %u, vacío %u
+Buttons: ZL/ZR tabs, X add, Y preview	ZL/ZR pestañas, X añadir, Y muestra
+Main menu	Menú principal
+Sing	Cantar
+Party	Fiesta
+Options	Opciones
+Exit	Salir
+Pick a song and go	Elige y canta
+Take turns, compare	Por turnos, a comparar
+Settings and mics	Ajustes y micros
+Back to Wii U	Volver a Wii U
+Family karaoke	Karaoke en familia
+Who's singing?	¿Quién canta?
+%d of %d	%d de %d
+Miis (%d)	Mii (%d)
+Guests	Invitados
+More	Más
+Difficulty	Dificultad
+Easy	Fácil
+Medium	Medio
+Hard	Difícil
+Microphone	Micrófono
+Tap to add	Toca para añadir
+Full	Lleno
+Choose a singer on the left	Elige a la izquierda
+No microphone available	No hay micrófono libre
+Microphone *	Micrófono *
+Mic %s	Micro %s
+Reconnect	Reconectar
+This song was removed	Esta canción se eliminó
+Connect a microphone	Conecta un micrófono
+Tap a Mii or guest to begin	Toca un Mii o invitado
+Tap a mic to reassign	Toca un micro para cambiar
+Tap difficulty or mic to change	Toca nivel o micro
+Cancel	Cancelar
+Save changes	Guardar
+Choose singer %d	Elige cantante %d
+Console Miis (%d)	Mii de la consola (%d)
+Console Miis (%d)  -  %d/%d	Mii de la consola (%d)  -  %d/%d
+No console Miis found. Choose Guests.	No hay Mii. Elige Invitados.
+Select	Elegir
+Selected	Elegido
+Swap with singer %d	Cambiar con %d
+Tap a name or face to choose	Toca un nombre o cara
+Choose your duet parts	Elegid vuestra voz
+Not singing	No canta
+Start duet	Empezar dúo
+Tone deaf	Sin oído
+Amateur	Aficionado
+Wannabe	Aspirante
+Hopeful	Promesa
+Rising star	Estrella naciente
+Lead singer	Voz principal
+Superstar	Superestrella
+Megastar	Megaestrella
+Miss	Fallo
+Poor	Flojo
+Good!	¡Bien!
+Excellent!	¡Genial!
+Unavailable	No disponible
+Waiting for SD	Esperando a la SD
+Up next	A continuación
++%d more	+%d más
+Nothing else queued	Nada más en cola
+Add songs on the GamePad	Añade en el GamePad
+Choose on the GamePad	Elige en el GamePad
+Choose your song	Elige tu canción
+Choose a song on the GamePad	Elige una canción en el GamePad
+Coming up	Ahora viene
+Start on the GamePad	Empieza en el GamePad
+Choose duet parts on the GamePad	Elegid voces en el GamePad
+Warm up those voices	Calentad la voz
+Waiting for microphones	Esperando micrófonos
+%d in a row!	¡%d seguidas!
+Score	Puntos
+New best!	¡Nuevo récord!
+Best	Récord
+%s  -  Rank %d  -  %d plays	%s  -  Puesto %d  -  %d veces
+Score unavailable	Sin puntuación
+Guest session	Invitado
+Notes	Notas
+Golden notes	Notas doradas
+Line bonus	Bonus de frase
+Results	Resultados
+1st	1.º
+2nd	2.º
+3rd	3.º
+4th	4.º
+Next turn:  %s	Turno de:  %s
+Starting in %d	Empieza en %d
+Follow the steps on the GamePad	Sigue los pasos en el GamePad
+Press A on the GamePad to carry on	Pulsa A para seguir
+Getting started	Primeros pasos
+Storage and network	Almacenamiento y red
+Could not save settings	No se pudo guardar
+Choose your language	Elige el idioma
+Welcome!	¡Bienvenidos!
+Your songs	Tus canciones
+Ready to sing	Listos para cantar
+Hi! I am your microphone mascot.	¡Hola! Soy tu mascota micrófono.
+Sing along to your own songs, alone or together.	Canta tus canciones, solo o en grupo.
+This game comes without songs.	El juego no incluye canciones.
+Put one folder per song, with its chart and music, in:	Una carpeta por canción (letra y música) en:
+Songs found: %d	Canciones: %d
+Choose another folder	Elegir otra carpeta
+Network library (optional)	Biblioteca en red (opcional)
+Plug USB microphones into the console.	Conecta micrófonos USB a la consola.
+The GamePad microphone also works.	El micrófono del GamePad también sirve.
+USB microphone inputs: %d	Entradas de micro USB: %d
+Pick a song, choose your singers and press Start.	Elige canción y cantantes y pulsa Empezar.
+You can open this guide again from Settings.	Esta guía sigue en Ajustes.
+Let's sing!	¡A cantar!
+Songs folder	Carpeta de canciones
+Choose folder	Elegir carpeta
+Network library	Biblioteca en red
+Server address	Dirección del servidor
+Not set	Sin definir
+Change address	Cambiar dirección
+Download space on SD	Espacio para descargas
+Change size	Cambiar tamaño
+Use only a home network you trust.	Úsalo solo en una red doméstica de confianza.
+Choose your songs folder	Elige la carpeta
+No folders in here	No hay carpetas
+Use this folder	Usar esta carpeta
+Example: http://address:8080/music (home network only)	Ejemplo: http://dirección:8080/music (red local)
+Use http:// and a home network address	Usa http:// y una dirección local
+%d added   %d updated   %d removed	%d nuevas   %d cambiadas   %d quitadas
+Scan failed - check SD or library size	Error al buscar - revisa la SD
+Cache full - check queue or limit	Caché llena - revisa cola o límite
+Download failed - Refresh to retry	Falló la descarga - actualiza
+NAS online	NAS conectado
+NAS offline	NAS sin conexión
+Check NAS	Revisa el NAS
+NAS cached	NAS en caché
+Scanning   %d folders	Revisando   %d carpetas
+Cover	Portada
+Caching	Guardando
+Library worker unavailable	Biblioteca no disponible
+Check microphones on Singers	Revisa los micros en Cantantes
+Check mics in Queue / Edit	Revisa los micros en la cola
+Finding songs...	Buscando canciones...
+Loading preview...	Cargando muestra...
+Preview unavailable. Press B to return.	Sin muestra. Pulsa B.
+SD history write failed	No se guardó el historial
+SD profile write failed	No se guardó el perfil
+Loading song...	Cargando canción...
+Audio not found: *	Falta el audio: *
+Guest 1	Invitado 1
+Guest 2	Invitado 2
+Guest 3	Invitado 3
+Guest 4	Invitado 4
+No notes found in *	Sin notas en *
+Invalid BPM in *	BPM no válido en *
+Invalid or oversized chart	Archivo de canción no válido o demasiado grande
+Touch a tile, or use Left / Right and A	Toca un panel, o Izq./Der. y A

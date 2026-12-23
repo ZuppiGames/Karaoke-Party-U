@@ -1,0 +1,245 @@
+# Provisional translation, not yet checked by a native speaker.
+Library	Músicas
+Queue	Fila
+Singers	Cantores
+Audio	Áudio
+Get ready!	Preparem-se!
+Check the microphones	Verifique os microfones
+Paused	Pausado
+Great singing!	Mandou bem!
+On stage	No palco
+Up next: %s	A seguir: %s
+Pick a song	Escolha uma música
+Then sing your heart out	E solte a voz
+Start	Começar
+Pause	Pausar
+Resume	Continuar
+Get ready	Prepare-se
+Next	Próximo
+Removed	Removida
+Not on SD	Fora do SD
+Skip	Pular
+Stop	Parar
+Done	Pronto
+Menu	Menu
+On SD	No SD
+Retry	Repetir
+Looking for songs...	Procurando músicas...
+The queue is empty	A fila está vazia
+No songs yet	Ainda não há músicas
+No songs match	Nenhuma música encontrada
+Add songs from the Library tab	Adicione na aba Músicas
+Settings: Songs and storage shows where to put them	Ajustes: «Músicas e armazenamento» mostra onde
+Try another search	Tente outra busca
+Clear	Limpar
+Space	Espaço
+Delete	Apagar
+Shift	Shift
+Search songs or artists	Buscar música ou artista
+Refreshing songs...	Atualizando...
+%d song	%d música
+%d songs	%d músicas
+Queue full	Fila cheia
+Add to queue	Adicionar à fila
+Nothing queued yet	Nada na fila
+Up next: %d song	A seguir: %d música
+Up next: %d songs	A seguir: %d músicas
+Songs play from the top	Tocam de cima para baixo
+Edit singers	Editar cantores
+Gain %dx   %s	Ganho %dx   %s
+No signal	Sem sinal
+Mic off	Sem microfone
+ON STAGE	NO PALCO
+UP NEXT	A SEGUIR
+Who's ready to sing?	Quem vai cantar?
+Tap a face to choose a Mii or guest	Toque num rosto: Mii ou convidado
+Two turns	Em turnos
+Sing together	Juntos
+Player %d	Jogador %d
+Singer %d	Cantor %d
+Back	Voltar
+  (muted)	  (mudo)
+Voice volume	Volume da voz
+Reverb	Reverberação
+Auto-Tune	Afinação
+A roomy echo on this voice	Um eco amplo nesta voz
+Nudges notes toward the tune	Aproxima as notas da melodia
+On	Sim
+Off	Não
+Music	Música
+TV vocals	Vozes na TV
+Turn off	Desativar
+Turn on	Ativar
+No microphone	Sem microfone
+Unmute	Reativar
+Mute	Mudo
+Effects	Efeitos
+Song previews	Prévias das músicas
+Video on the next song	Vídeo na próxima música
+Background video	Vídeo de fundo
+Note labels on TV	Nomes das notas na TV
+Song library	Biblioteca
+%d songs   %s	%d músicas   %s
+SD card	Cartão SD
+Refreshing...	Atualizando...
+Refresh catalogue	Atualizar lista
+Microphones	Microfones
+Find mics	Buscar
+Setup	Configuração
+Songs and storage	Músicas
+Guide and language	Guia
+Miis %d    Audio: late %u, starved %u	Miis %d    Áudio: atrasos %u, vazios %u
+Buttons: ZL/ZR tabs, X add, Y preview	ZL/ZR abas, X adicionar, Y prévia
+Main menu	Menu principal
+Sing	Cantar
+Party	Festa
+Options	Opções
+Exit	Sair
+Pick a song and go	Escolha e cante
+Take turns, compare	Um de cada vez
+Settings and mics	Ajustes e microfones
+Back to Wii U	Voltar ao Wii U
+Family karaoke	Karaokê em família
+Who's singing?	Quem canta?
+%d of %d	%d de %d
+Miis (%d)	Miis (%d)
+Guests	Convidados
+More	Mais
+Difficulty	Dificuldade
+Easy	Fácil
+Medium	Médio
+Hard	Difícil
+Microphone	Microfone
+Tap to add	Toque
+Full	Cheio
+Choose a singer on the left	Escolha à esquerda
+No microphone available	Sem microfone livre
+Microphone *	Microfone *
+Mic %s	Mic %s
+Reconnect	Reconectar
+This song was removed	Esta música foi removida
+Connect a microphone	Conecte um microfone
+Tap a Mii or guest to begin	Toque num Mii ou convidado
+Tap a mic to reassign	Toque num microfone para trocar
+Tap difficulty or mic to change	Toque no nível ou microfone
+Cancel	Cancelar
+Save changes	Salvar
+Choose singer %d	Escolha o cantor %d
+Console Miis (%d)	Miis do console (%d)
+Console Miis (%d)  -  %d/%d	Miis do console (%d)  -  %d/%d
+No console Miis found. Choose Guests.	Nenhum Mii. Escolha Convidados.
+Select	Escolher
+Selected	Escolhido
+Swap with singer %d	Trocar com %d
+Tap a name or face to choose	Toque num nome ou rosto
+Choose your duet parts	Escolham as partes
+Not singing	Não canta
+Start duet	Começar dueto
+Tone deaf	Desafinado
+Amateur	Amador
+Wannabe	Aspirante
+Hopeful	Promessa
+Rising star	Estrela em ascensão
+Lead singer	Vocalista
+Superstar	Superastro
+Megastar	Megaestrela
+Miss	Errou
+Poor	Fraco
+Good!	Boa!
+Excellent!	Excelente!
+Unavailable	Indisponível
+Waiting for SD	Aguardando SD
+Up next	A seguir
++%d more	+%d mais
+Nothing else queued	Mais nada na fila
+Add songs on the GamePad	Adicione no GamePad
+Choose on the GamePad	Escolha no GamePad
+Choose your song	Escolha sua música
+Choose a song on the GamePad	Escolha uma música no GamePad
+Coming up	A seguir
+Start on the GamePad	Comece no GamePad
+Choose duet parts on the GamePad	Escolham as partes no GamePad
+Warm up those voices	Aqueçam a voz
+Waiting for microphones	Aguardando microfones
+%d in a row!	%d seguidas!
+Score	Pontos
+New best!	Novo recorde!
+Best	Recorde
+%s  -  Rank %d  -  %d plays	%s  -  Posição %d  -  %d vezes
+Score unavailable	Sem pontuação
+Guest session	Convidado
+Notes	Notas
+Golden notes	Notas douradas
+Line bonus	Bônus de linha
+Results	Resultados
+1st	1º
+2nd	2º
+3rd	3º
+4th	4º
+Next turn:  %s	Vez de:  %s
+Starting in %d	Começa em %d
+Follow the steps on the GamePad	Siga os passos no GamePad
+Press A on the GamePad to carry on	Aperte A para continuar
+Getting started	Primeiros passos
+Storage and network	Armazenamento e rede
+Could not save settings	Não foi possível salvar
+Choose your language	Escolha o idioma
+Welcome!	Boas-vindas!
+Your songs	Suas músicas
+Ready to sing	Tudo pronto
+Hi! I am your microphone mascot.	Oi! Sou o mascote microfone.
+Sing along to your own songs, alone or together.	Cante suas músicas, sozinho ou junto.
+This game comes without songs.	O jogo não vem com músicas.
+Put one folder per song, with its chart and music, in:	Uma pasta por música (letra e áudio) em:
+Songs found: %d	Músicas encontradas: %d
+Choose another folder	Escolher outra pasta
+Network library (optional)	Biblioteca em rede (opcional)
+Plug USB microphones into the console.	Conecte microfones USB ao console.
+The GamePad microphone also works.	O microfone do GamePad também serve.
+USB microphone inputs: %d	Entradas de microfone USB: %d
+Pick a song, choose your singers and press Start.	Escolha música e cantores e toque em Começar.
+You can open this guide again from Settings.	Este guia fica nos ajustes.
+Let's sing!	Vamos cantar!
+Songs folder	Pasta de músicas
+Choose folder	Escolher pasta
+Network library	Biblioteca em rede
+Server address	Endereço do servidor
+Not set	Não definido
+Change address	Mudar endereço
+Download space on SD	Espaço para downloads
+Change size	Mudar tamanho
+Use only a home network you trust.	Use só numa rede doméstica confiável.
+Choose your songs folder	Escolha a pasta
+No folders in here	Nenhuma pasta aqui
+Use this folder	Usar esta pasta
+Example: http://address:8080/music (home network only)	Exemplo: http://endereço:8080/music (rede local)
+Use http:// and a home network address	Use http:// e um endereço local
+%d added   %d updated   %d removed	%d novas   %d atualizadas   %d removidas
+Scan failed - check SD or library size	Falha na busca - verifique o SD
+Cache full - check queue or limit	Cache cheio - veja a fila ou o limite
+Download failed - Refresh to retry	Falha no download - atualize
+NAS online	NAS online
+NAS offline	NAS offline
+Check NAS	Verifique o NAS
+NAS cached	NAS em cache
+Scanning   %d folders	Lendo   %d pastas
+Cover	Capa
+Caching	Baixando
+Library worker unavailable	Biblioteca indisponível
+Check microphones on Singers	Verifique os microfones em Cantores
+Check mics in Queue / Edit	Verifique os microfones na fila
+Finding songs...	Procurando músicas...
+Loading preview...	Carregando prévia...
+Preview unavailable. Press B to return.	Prévia indisponível. Aperte B.
+SD history write failed	Histórico não salvo
+SD profile write failed	Perfil não salvo
+Loading song...	Carregando música...
+Audio not found: *	Áudio não encontrado: *
+Guest 1	Convidado 1
+Guest 2	Convidado 2
+Guest 3	Convidado 3
+Guest 4	Convidado 4
+No notes found in *	Sem notas em *
+Invalid BPM in *	BPM inválido em *
+Invalid or oversized chart	Arquivo da música inválido ou grande demais
+Touch a tile, or use Left / Right and A	Toque num bloco, ou Esquerda/Direita e A

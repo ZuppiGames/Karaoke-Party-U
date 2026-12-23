@@ -1,0 +1,245 @@
+# Provisional translation, not yet checked by a native speaker.
+Library	曲一覧
+Queue	予約
+Singers	歌手
+Audio	音量
+Get ready!	準備してね！
+Check the microphones	マイクを確認してください
+Paused	一時停止中
+Great singing!	上手に歌えました！
+On stage	歌唱中
+Up next: %s	次の曲：%s
+Pick a song	曲を選んでね
+Then sing your heart out	思いきり歌おう
+Start	スタート
+Pause	一時停止
+Resume	再開
+Get ready	準備中
+Next	次へ
+Removed	削除済み
+Not on SD	SDにありません
+Skip	とばす
+Stop	やめる
+Done	完了
+Menu	メニュー
+On SD	SDにあり
+Retry	再試行
+Looking for songs...	曲を探しています…
+The queue is empty	予約はありません
+No songs yet	曲がまだありません
+No songs match	該当する曲がありません
+Add songs from the Library tab	曲一覧から追加してください
+Settings: Songs and storage shows where to put them	設定の「曲と保存先」で場所を確認できます
+Try another search	別の言葉で検索してください
+Clear	全消去
+Space	空白
+Delete	1字消す
+Shift	大文字
+Search songs or artists	曲名・歌手名で検索
+Refreshing songs...	更新中…
+%d song	%d曲
+%d songs	%d曲
+Queue full	予約がいっぱい
+Add to queue	予約する
+Nothing queued yet	予約はまだありません
+Up next: %d song	予約：%d曲
+Up next: %d songs	予約：%d曲
+Songs play from the top	上から順に再生します
+Edit singers	歌手を変更
+Gain %dx   %s	感度 %d倍   %s
+No signal	信号なし
+Mic off	マイクなし
+ON STAGE	歌唱中
+UP NEXT	次
+Who's ready to sing?	歌うのはだれ？
+Tap a face to choose a Mii or guest	顔をタッチしてMiiかゲストを選択
+Two turns	交代で歌う
+Sing together	いっしょに歌う
+Player %d	プレイヤー%d
+Singer %d	歌手%d
+Back	戻る
+  (muted)	（ミュート）
+Voice volume	声の音量
+Reverb	リバーブ
+Auto-Tune	音程補正
+A roomy echo on this voice	この声に響きを加えます
+Nudges notes toward the tune	音程をメロディに近づけます
+On	オン
+Off	オフ
+Music	音楽
+TV vocals	テレビの声
+Turn off	オフにする
+Turn on	オンにする
+No microphone	マイクなし
+Unmute	解除
+Mute	ミュート
+Effects	エフェクト
+Song previews	試聴
+Video on the next song	次の曲から動画
+Background video	背景の動画
+Note labels on TV	テレビに音名を表示
+Song library	ライブラリ
+%d songs   %s	%d曲   %s
+SD card	SDカード
+Refreshing...	更新中…
+Refresh catalogue	曲一覧を更新
+Microphones	マイク
+Find mics	マイク検索
+Setup	セットアップ
+Songs and storage	曲と保存先
+Guide and language	ガイド
+Miis %d    Audio: late %u, starved %u	Mii %d    音声：遅延%u、不足%u
+Buttons: ZL/ZR tabs, X add, Y preview	ZL/ZR：切替　X：予約　Y：試聴
+Main menu	メインメニュー
+Sing	歌う
+Party	パーティー
+Options	設定
+Exit	終了
+Pick a song and go	曲を選んですぐ歌う
+Take turns, compare	順番に歌って競う
+Settings and mics	設定とマイク
+Back to Wii U	Wii Uに戻る
+Family karaoke	家族でカラオケ
+Who's singing?	だれが歌う？
+%d of %d	%d / %d人
+Miis (%d)	Mii（%d）
+Guests	ゲスト
+More	次へ
+Difficulty	難易度
+Easy	かんたん
+Medium	ふつう
+Hard	むずかしい
+Microphone	マイク
+Tap to add	タッチで追加
+Full	満員
+Choose a singer on the left	左から歌手を選んでください
+No microphone available	使えるマイクがありません
+Microphone *	マイク*
+Mic %s	マイク%s
+Reconnect	再接続
+This song was removed	この曲は削除されました
+Connect a microphone	マイクを接続してください
+Tap a Mii or guest to begin	Miiかゲストをタッチ
+Tap a mic to reassign	マイクをタッチして割り当て
+Tap difficulty or mic to change	難易度やマイクはタッチで変更
+Cancel	キャンセル
+Save changes	保存
+Choose singer %d	歌手%dを選択
+Console Miis (%d)	本体のMii（%d）
+Console Miis (%d)  -  %d/%d	本体のMii（%d） - %d/%d
+No console Miis found. Choose Guests.	Miiがありません。ゲストを選んでください
+Select	選ぶ
+Selected	選択中
+Swap with singer %d	歌手%dと交換
+Tap a name or face to choose	名前か顔をタッチして選択
+Choose your duet parts	デュエットのパートを選択
+Not singing	不参加
+Start duet	デュエット開始
+Tone deaf	音痴
+Amateur	アマチュア
+Wannabe	見習い
+Hopeful	期待の新人
+Rising star	期待の星
+Lead singer	ボーカリスト
+Superstar	スーパースター
+Megastar	メガスター
+Miss	ミス
+Poor	もう少し
+Good!	いいね！
+Excellent!	すばらしい！
+Unavailable	利用できません
+Waiting for SD	SDへの保存待ち
+Up next	次の曲
++%d more	ほか%d曲
+Nothing else queued	ほかに予約はありません
+Add songs on the GamePad	GamePadで予約してください
+Choose on the GamePad	GamePadで選んでください
+Choose your song	曲を選んでね
+Choose a song on the GamePad	GamePadで曲を選んでください
+Coming up	まもなく
+Start on the GamePad	GamePadでスタート
+Choose duet parts on the GamePad	GamePadでパートを選んでください
+Warm up those voices	声の準備をしよう
+Waiting for microphones	マイクを待っています
+%d in a row!	%d連続！
+Score	得点
+New best!	新記録！
+Best	最高
+%s  -  Rank %d  -  %d plays	%s - %d位 - %d回
+Score unavailable	記録できません
+Guest session	ゲスト
+Notes	音符
+Golden notes	ゴールド音符
+Line bonus	フレーズボーナス
+Results	結果
+1st	1位
+2nd	2位
+3rd	3位
+4th	4位
+Next turn:  %s	次は：%s
+Starting in %d	開始まで%d
+Follow the steps on the GamePad	GamePadの案内に従ってください
+Press A on the GamePad to carry on	GamePadのAで再開
+Getting started	はじめに
+Storage and network	保存先とネットワーク
+Could not save settings	設定を保存できません
+Choose your language	言語を選んでください
+Welcome!	ようこそ！
+Your songs	あなたの曲
+Ready to sing	準備完了
+Hi! I am your microphone mascot.	こんにちは！マイクのマスコットです。
+Sing along to your own songs, alone or together.	自分の曲を、ひとりでもみんなでも歌えます。
+This game comes without songs.	このゲームに曲は含まれていません。
+Put one folder per song, with its chart and music, in:	曲ごとに譜面と音声のフォルダーを置く場所：
+Songs found: %d	見つかった曲：%d
+Choose another folder	別のフォルダーを選ぶ
+Network library (optional)	ネットワークの曲（任意）
+Plug USB microphones into the console.	USBマイクを本体に接続してください。
+The GamePad microphone also works.	GamePadのマイクも使えます。
+USB microphone inputs: %d	USBマイク入力：%d
+Pick a song, choose your singers and press Start.	曲と歌手を選んでスタートを押そう。
+You can open this guide again from Settings.	このガイドは設定から開けます。
+Let's sing!	歌おう！
+Songs folder	曲のフォルダー
+Choose folder	フォルダーを選ぶ
+Network library	ネットワークの曲
+Server address	サーバーのアドレス
+Not set	未設定
+Change address	アドレスを変更
+Download space on SD	SDのダウンロード容量
+Change size	容量を変更
+Use only a home network you trust.	信頼できる家庭内ネットワークでのみ使用してください。
+Choose your songs folder	曲のフォルダーを選択
+No folders in here	フォルダーがありません
+Use this folder	このフォルダーを使う
+Example: http://address:8080/music (home network only)	例：http://アドレス:8080/music（家庭内のみ）
+Use http:// and a home network address	http://と家庭内アドレスを入力してください
+%d added   %d updated   %d removed	追加%d   更新%d   削除%d
+Scan failed - check SD or library size	読み込み失敗：SDを確認してください
+Cache full - check queue or limit	保存容量がいっぱいです
+Download failed - Refresh to retry	ダウンロード失敗：更新で再試行
+NAS online	NAS接続中
+NAS offline	NASに接続できません
+Check NAS	NASを確認
+NAS cached	NAS（保存分）
+Scanning   %d folders	読み込み中   %dフォルダー
+Cover	ジャケット
+Caching	保存中
+Library worker unavailable	ライブラリを利用できません
+Check microphones on Singers	歌手画面でマイクを確認してください
+Check mics in Queue / Edit	予約の編集でマイクを確認してください
+Finding songs...	曲を探しています…
+Loading preview...	試聴を読み込み中…
+Preview unavailable. Press B to return.	試聴できません。Bで戻ります。
+SD history write failed	履歴を保存できません
+SD profile write failed	プロフィールを保存できません
+Loading song...	曲を読み込み中…
+Audio not found: *	音声がありません：*
+Guest 1	ゲスト1
+Guest 2	ゲスト2
+Guest 3	ゲスト3
+Guest 4	ゲスト4
+No notes found in *	音符がありません：*
+Invalid BPM in *	BPMが正しくありません：*
+Invalid or oversized chart	譜面ファイルが正しくないか大きすぎます
+Touch a tile, or use Left / Right and A	タッチするか、左右とAで選択

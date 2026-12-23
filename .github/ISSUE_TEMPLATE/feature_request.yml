@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to Karaoke Party U
+title: "[Feature] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do that you cannot do now?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How might it work?
+  - type: markdown
+    attributes:
+      value: Requests for songs cannot be accepted. The game does not distribute songs.

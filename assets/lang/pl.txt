@@ -1,0 +1,245 @@
+# Provisional translation, not yet checked by a native speaker.
+Library	Utwory
+Queue	Kolejka
+Singers	Śpiewacy
+Audio	Dźwięk
+Get ready!	Przygotuj się!
+Check the microphones	Sprawdź mikrofony
+Paused	Pauza
+Great singing!	Świetny śpiew!
+On stage	Na scenie
+Up next: %s	Następnie: %s
+Pick a song	Wybierz utwór
+Then sing your heart out	I śpiewaj na całego
+Start	Start
+Pause	Pauza
+Resume	Wznów
+Get ready	Gotów
+Next	Dalej
+Removed	Usunięty
+Not on SD	Brak na SD
+Skip	Pomiń
+Stop	Stop
+Done	Gotowe
+Menu	Menu
+On SD	Na SD
+Retry	Ponów
+Looking for songs...	Szukanie utworów...
+The queue is empty	Kolejka jest pusta
+No songs yet	Brak utworów
+No songs match	Brak wyników
+Add songs from the Library tab	Dodaj z zakładki Utwory
+Settings: Songs and storage shows where to put them	Ustawienia: „Utwory i pamięć” pokazują gdzie
+Try another search	Spróbuj innego hasła
+Clear	Wyczyść
+Space	Spacja
+Delete	Usuń
+Shift	Shift
+Search songs or artists	Szukaj utworu lub artysty
+Refreshing songs...	Odświeżanie...
+%d song	Utwory: %d
+%d songs	Utwory: %d
+Queue full	Kolejka pełna
+Add to queue	Do kolejki
+Nothing queued yet	Kolejka pusta
+Up next: %d song	W kolejce: %d
+Up next: %d songs	W kolejce: %d
+Songs play from the top	Od góry listy
+Edit singers	Zmień śpiewaków
+Gain %dx   %s	Czułość %dx   %s
+No signal	Brak sygnału
+Mic off	Mikrofon wył.
+ON STAGE	SCENA
+UP NEXT	NASTĘPNI
+Who's ready to sing?	Kto śpiewa?
+Tap a face to choose a Mii or guest	Dotknij twarzy: Mii lub gość
+Two turns	Na zmianę
+Sing together	Razem
+Player %d	Gracz %d
+Singer %d	Śpiewak %d
+Back	Wstecz
+  (muted)	  (wyciszony)
+Voice volume	Głośność głosu
+Reverb	Pogłos
+Auto-Tune	Autotune
+A roomy echo on this voice	Przestrzenne echo tego głosu
+Nudges notes toward the tune	Dociąga dźwięki do melodii
+On	Wł.
+Off	Wył.
+Music	Muzyka
+TV vocals	Wokal w TV
+Turn off	Wyłącz
+Turn on	Włącz
+No microphone	Brak mikrofonu
+Unmute	Włącz głos
+Mute	Wycisz
+Effects	Efekty
+Song previews	Podglądy utworów
+Video on the next song	Wideo od następnego
+Background video	Wideo w tle
+Note labels on TV	Nazwy nut w TV
+Song library	Biblioteka
+%d songs   %s	Utwory: %d   %s
+SD card	Karta SD
+Refreshing...	Odświeżam...
+Refresh catalogue	Odśwież listę
+Microphones	Mikrofony
+Find mics	Szukaj
+Setup	Konfiguracja
+Songs and storage	Pamięć
+Guide and language	Pomoc
+Miis %d    Audio: late %u, starved %u	Mii: %d    Dźwięk: spóźn. %u, braki %u
+Buttons: ZL/ZR tabs, X add, Y preview	ZL/ZR karty, X dodaj, Y podgląd
+Main menu	Menu główne
+Sing	Śpiewaj
+Party	Impreza
+Options	Opcje
+Exit	Wyjście
+Pick a song and go	Wybierz i śpiewaj
+Take turns, compare	Na zmianę, kto lepszy
+Settings and mics	Ustawienia i mikrofony
+Back to Wii U	Powrót do Wii U
+Family karaoke	Rodzinne karaoke
+Who's singing?	Kto śpiewa?
+%d of %d	%d z %d
+Miis (%d)	Mii (%d)
+Guests	Goście
+More	Więcej
+Difficulty	Poziom
+Easy	Łatwy
+Medium	Średni
+Hard	Trudny
+Microphone	Mikrofon
+Tap to add	Dotknij
+Full	Pełne
+Choose a singer on the left	Wybierz z lewej
+No microphone available	Brak wolnego mikrofonu
+Microphone *	Mikrofon *
+Mic %s	Mik. %s
+Reconnect	Podłącz
+This song was removed	Ten utwór usunięto
+Connect a microphone	Podłącz mikrofon
+Tap a Mii or guest to begin	Dotknij Mii lub gościa
+Tap a mic to reassign	Dotknij mikrofonu, by zmienić
+Tap difficulty or mic to change	Dotknij, by zmienić
+Cancel	Anuluj
+Save changes	Zapisz
+Choose singer %d	Wybierz śpiewaka %d
+Console Miis (%d)	Mii z konsoli: %d
+Console Miis (%d)  -  %d/%d	Mii z konsoli: %d  -  %d/%d
+No console Miis found. Choose Guests.	Brak Mii. Wybierz Goście.
+Select	Wybierz
+Selected	Wybrany
+Swap with singer %d	Zamień ze śpiewakiem %d
+Tap a name or face to choose	Dotknij imienia lub twarzy
+Choose your duet parts	Wybierzcie partie
+Not singing	Nie śpiewa
+Start duet	Start duetu
+Tone deaf	Bez słuchu
+Amateur	Amator
+Wannabe	Naśladowca
+Hopeful	Nadzieja
+Rising star	Wschodząca gwiazda
+Lead singer	Solista
+Superstar	Supergwiazda
+Megastar	Megagwiazda
+Miss	Pudło
+Poor	Słabo
+Good!	Dobrze!
+Excellent!	Świetnie!
+Unavailable	Niedostępny
+Waiting for SD	Czeka na SD
+Up next	Następnie
++%d more	+%d więcej
+Nothing else queued	Nic więcej w kolejce
+Add songs on the GamePad	Dodaj na GamePadzie
+Choose on the GamePad	Wybierz na GamePadzie
+Choose your song	Wybierz utwór
+Choose a song on the GamePad	Wybierz utwór na GamePadzie
+Coming up	Za chwilę
+Start on the GamePad	Uruchom na GamePadzie
+Choose duet parts on the GamePad	Wybierzcie partie na GamePadzie
+Warm up those voices	Rozgrzejcie głosy
+Waiting for microphones	Czekam na mikrofony
+%d in a row!	%d z rzędu!
+Score	Wynik
+New best!	Nowy rekord!
+Best	Rekord
+%s  -  Rank %d  -  %d plays	%s  -  Miejsce %d  -  próby: %d
+Score unavailable	Brak wyniku
+Guest session	Gość
+Notes	Nuty
+Golden notes	Złote nuty
+Line bonus	Premia za wers
+Results	Wyniki
+1st	1.
+2nd	2.
+3rd	3.
+4th	4.
+Next turn:  %s	Teraz:  %s
+Starting in %d	Start za %d
+Follow the steps on the GamePad	Postępuj według kroków na GamePadzie
+Press A on the GamePad to carry on	Naciśnij A, by kontynuować
+Getting started	Pierwsze kroki
+Storage and network	Pamięć i sieć
+Could not save settings	Nie udało się zapisać
+Choose your language	Wybierz język
+Welcome!	Witaj!
+Your songs	Twoje utwory
+Ready to sing	Gotowe do śpiewania
+Hi! I am your microphone mascot.	Cześć! Jestem twoją mikrofonową maskotką.
+Sing along to your own songs, alone or together.	Śpiewaj własne utwory, solo lub razem.
+This game comes without songs.	Gra nie zawiera utworów.
+Put one folder per song, with its chart and music, in:	Jeden folder na utwór (tekst i muzyka) w:
+Songs found: %d	Znalezione utwory: %d
+Choose another folder	Wybierz inny folder
+Network library (optional)	Biblioteka sieciowa (opcja)
+Plug USB microphones into the console.	Podłącz mikrofony USB do konsoli.
+The GamePad microphone also works.	Działa też mikrofon GamePada.
+USB microphone inputs: %d	Wejścia mikrofonów USB: %d
+Pick a song, choose your singers and press Start.	Wybierz utwór i śpiewaków, potem Start.
+You can open this guide again from Settings.	Ten przewodnik jest w ustawieniach.
+Let's sing!	Śpiewamy!
+Songs folder	Folder utworów
+Choose folder	Wybierz folder
+Network library	Biblioteka sieciowa
+Server address	Adres serwera
+Not set	Nie ustawiono
+Change address	Zmień adres
+Download space on SD	Miejsce na pobrane
+Change size	Zmień rozmiar
+Use only a home network you trust.	Tylko w zaufanej sieci domowej.
+Choose your songs folder	Wybierz folder utworów
+No folders in here	Brak folderów
+Use this folder	Użyj tego folderu
+Example: http://address:8080/music (home network only)	Np. http://adres:8080/music (sieć domowa)
+Use http:// and a home network address	Użyj http:// i adresu z sieci domowej
+%d added   %d updated   %d removed	Nowe: %d   zmienione: %d   usunięte: %d
+Scan failed - check SD or library size	Błąd skanowania - sprawdź SD
+Cache full - check queue or limit	Pamięć pełna - sprawdź limit
+Download failed - Refresh to retry	Błąd pobierania - odśwież
+NAS online	NAS online
+NAS offline	NAS offline
+Check NAS	Sprawdź NAS
+NAS cached	NAS z pamięci
+Scanning   %d folders	Skanowanie   folderów: %d
+Cover	Okładka
+Caching	Pobieranie
+Library worker unavailable	Biblioteka niedostępna
+Check microphones on Singers	Sprawdź mikrofony w zakładce Śpiewacy
+Check mics in Queue / Edit	Sprawdź mikrofony w kolejce
+Finding songs...	Szukanie utworów...
+Loading preview...	Ładowanie podglądu...
+Preview unavailable. Press B to return.	Brak podglądu. Naciśnij B.
+SD history write failed	Nie zapisano historii
+SD profile write failed	Nie zapisano profilu
+Loading song...	Ładowanie utworu...
+Audio not found: *	Brak pliku audio: *
+Guest 1	Gość 1
+Guest 2	Gość 2
+Guest 3	Gość 3
+Guest 4	Gość 4
+No notes found in *	Brak nut w *
+Invalid BPM in *	Błędne BPM w *
+Invalid or oversized chart	Błędny lub za duży plik utworu
+Touch a tile, or use Left / Right and A	Dotknij kafelka lub Lewo/Prawo i A

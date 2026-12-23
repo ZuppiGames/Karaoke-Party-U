@@ -1,0 +1,43 @@
+name: Microphone compatibility
+description: Report a USB microphone or adapter that works, partly works or does not work
+title: "[Microphone] "
+body:
+  - type: markdown
+    attributes:
+      value: Reports that a device **works** are as useful as reports that it does not.
+  - type: input
+    id: device
+    attributes:
+      label: Make and model
+    validations:
+      required: true
+  - type: input
+    id: usbid
+    attributes:
+      label: USB ID, if you know it
+      description: Such as 1234:abcd, from your computer's device information.
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Works
+        - Partly works
+        - Not found
+        - Found, but no sound or score
+    validations:
+      required: true
+  - type: dropdown
+    id: count
+    attributes:
+      label: Microphones connected at once
+      options: ["1", "2", "3", "4"]
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup and details
+      description: USB ports used, hub if any, game version, and what you saw. A hub is untested.
+    validations:
+      required: true

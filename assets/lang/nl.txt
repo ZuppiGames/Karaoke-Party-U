@@ -1,0 +1,245 @@
+# Provisional translation, not yet checked by a native speaker.
+Library	Liedjes
+Queue	Wachtrij
+Singers	Zangers
+Audio	Geluid
+Get ready!	Maak je klaar!
+Check the microphones	Controleer de microfoons
+Paused	Gepauzeerd
+Great singing!	Mooi gezongen!
+On stage	Op het podium
+Up next: %s	Hierna: %s
+Pick a song	Kies een liedje
+Then sing your heart out	En zing uit volle borst
+Start	Start
+Pause	Pauze
+Resume	Verder
+Get ready	Klaar
+Next	Volgende
+Removed	Verwijderd
+Not on SD	Niet op SD
+Skip	Skip
+Stop	Stop
+Done	Klaar
+Menu	Menu
+On SD	Op SD
+Retry	Opnieuw
+Looking for songs...	Liedjes zoeken...
+The queue is empty	De wachtrij is leeg
+No songs yet	Nog geen liedjes
+No songs match	Geen treffers
+Add songs from the Library tab	Voeg liedjes toe via Liedjes
+Settings: Songs and storage shows where to put them	Instellingen: ‘Liedjes en opslag’ toont waar
+Try another search	Zoek iets anders
+Clear	Wissen
+Space	Spatie
+Delete	Wis
+Shift	Shift
+Search songs or artists	Zoek liedje of artiest
+Refreshing songs...	Vernieuwen...
+%d song	%d liedje
+%d songs	%d liedjes
+Queue full	Wachtrij vol
+Add to queue	In de wachtrij
+Nothing queued yet	Nog niets klaargezet
+Up next: %d song	Hierna: %d liedje
+Up next: %d songs	Hierna: %d liedjes
+Songs play from the top	Van boven naar beneden
+Edit singers	Zangers wijzigen
+Gain %dx   %s	Versterking %dx   %s
+No signal	Geen signaal
+Mic off	Microfoon uit
+ON STAGE	PODIUM
+UP NEXT	HIERNA
+Who's ready to sing?	Wie gaat zingen?
+Tap a face to choose a Mii or guest	Tik op een gezicht: Mii of gast
+Two turns	Om de beurt
+Sing together	Samen
+Player %d	Speler %d
+Singer %d	Zanger %d
+Back	Terug
+  (muted)	  (gedempt)
+Voice volume	Stemvolume
+Reverb	Galm
+Auto-Tune	Autotune
+A roomy echo on this voice	Ruimtelijke echo op deze stem
+Nudges notes toward the tune	Trekt noten naar de melodie
+On	Aan
+Off	Uit
+Music	Muziek
+TV vocals	Zang op tv
+Turn off	Uitzetten
+Turn on	Aanzetten
+No microphone	Geen microfoon
+Unmute	Herstel
+Mute	Dempen
+Effects	Effecten
+Song previews	Voorproefjes
+Video on the next song	Video bij volgend liedje
+Background video	Achtergrondvideo
+Note labels on TV	Nootnamen op tv
+Song library	Bibliotheek
+%d songs   %s	%d liedjes   %s
+SD card	SD-kaart
+Refreshing...	Bezig...
+Refresh catalogue	Lijst vernieuwen
+Microphones	Microfoons
+Find mics	Zoeken
+Setup	Instellen
+Songs and storage	Opslag
+Guide and language	Uitleg
+Miis %d    Audio: late %u, starved %u	Mii's %d    Audio: laat %u, leeg %u
+Buttons: ZL/ZR tabs, X add, Y preview	ZL/ZR tabs, X toevoegen, Y voorproefje
+Main menu	Hoofdmenu
+Sing	Zingen
+Party	Feest
+Options	Opties
+Exit	Stoppen
+Pick a song and go	Kies en zing
+Take turns, compare	Om de beurt, vergelijk
+Settings and mics	Instellingen, micro's
+Back to Wii U	Terug naar Wii U
+Family karaoke	Karaoke voor het gezin
+Who's singing?	Wie zingt?
+%d of %d	%d van %d
+Miis (%d)	Mii's (%d)
+Guests	Gasten
+More	Meer
+Difficulty	Niveau
+Easy	Makkelijk
+Medium	Normaal
+Hard	Moeilijk
+Microphone	Microfoon
+Tap to add	Tik
+Full	Vol
+Choose a singer on the left	Kies links een zanger
+No microphone available	Geen microfoon vrij
+Microphone *	Microfoon *
+Mic %s	Mic %s
+Reconnect	Opnieuw
+This song was removed	Dit liedje is verwijderd
+Connect a microphone	Sluit een microfoon aan
+Tap a Mii or guest to begin	Tik op een Mii of gast
+Tap a mic to reassign	Tik op een microfoon
+Tap difficulty or mic to change	Tik op niveau of microfoon
+Cancel	Annuleren
+Save changes	Opslaan
+Choose singer %d	Kies zanger %d
+Console Miis (%d)	Mii's op console (%d)
+Console Miis (%d)  -  %d/%d	Mii's op console (%d)  -  %d/%d
+No console Miis found. Choose Guests.	Geen Mii's. Kies Gasten.
+Select	Kies
+Selected	Gekozen
+Swap with singer %d	Wissel met zanger %d
+Tap a name or face to choose	Tik op naam of gezicht
+Choose your duet parts	Kies jullie partijen
+Not singing	Zingt niet
+Start duet	Start duet
+Tone deaf	Toondoof
+Amateur	Amateur
+Wannabe	Beginneling
+Hopeful	Belofte
+Rising star	Rijzende ster
+Lead singer	Leadzanger
+Superstar	Superster
+Megastar	Megaster
+Miss	Mis
+Poor	Matig
+Good!	Goed!
+Excellent!	Top!
+Unavailable	Niet beschikbaar
+Waiting for SD	Wacht op SD
+Up next	Hierna
++%d more	+%d meer
+Nothing else queued	Verder niets
+Add songs on the GamePad	Voeg toe op de GamePad
+Choose on the GamePad	Kies op de GamePad
+Choose your song	Kies je liedje
+Choose a song on the GamePad	Kies een liedje op de GamePad
+Coming up	Zo meteen
+Start on the GamePad	Start op de GamePad
+Choose duet parts on the GamePad	Kies partijen op de GamePad
+Warm up those voices	Warm je stem op
+Waiting for microphones	Wachten op microfoons
+%d in a row!	%d op rij!
+Score	Score
+New best!	Nieuw record!
+Best	Record
+%s  -  Rank %d  -  %d plays	%s  -  Plaats %d  -  %d keer
+Score unavailable	Geen score
+Guest session	Gast
+Notes	Noten
+Golden notes	Gouden noten
+Line bonus	Regelbonus
+Results	Uitslag
+1st	1e
+2nd	2e
+3rd	3e
+4th	4e
+Next turn:  %s	Nu:  %s
+Starting in %d	Start over %d
+Follow the steps on the GamePad	Volg de stappen op de GamePad
+Press A on the GamePad to carry on	Druk op A om verder te gaan
+Getting started	Aan de slag
+Storage and network	Opslag en netwerk
+Could not save settings	Opslaan mislukt
+Choose your language	Kies je taal
+Welcome!	Welkom!
+Your songs	Jouw liedjes
+Ready to sing	Klaar om te zingen
+Hi! I am your microphone mascot.	Hoi! Ik ben je microfoonmascotte.
+Sing along to your own songs, alone or together.	Zing je eigen liedjes, alleen of samen.
+This game comes without songs.	Het spel bevat geen liedjes.
+Put one folder per song, with its chart and music, in:	Eén map per liedje (tekstbestand en muziek) in:
+Songs found: %d	Gevonden liedjes: %d
+Choose another folder	Andere map kiezen
+Network library (optional)	Netwerkbibliotheek (optie)
+Plug USB microphones into the console.	Sluit USB-microfoons aan op de console.
+The GamePad microphone also works.	De GamePad-microfoon werkt ook.
+USB microphone inputs: %d	USB-microfooningangen: %d
+Pick a song, choose your singers and press Start.	Kies liedje en zangers en druk op Start.
+You can open this guide again from Settings.	Deze uitleg staat bij Instellingen.
+Let's sing!	Zingen!
+Songs folder	Liedjesmap
+Choose folder	Map kiezen
+Network library	Netwerkbibliotheek
+Server address	Serveradres
+Not set	Niet ingesteld
+Change address	Adres wijzigen
+Download space on SD	Downloadruimte op SD
+Change size	Grootte wijzigen
+Use only a home network you trust.	Alleen op een vertrouwd thuisnetwerk.
+Choose your songs folder	Kies de liedjesmap
+No folders in here	Geen mappen hier
+Use this folder	Deze map gebruiken
+Example: http://address:8080/music (home network only)	Voorbeeld: http://adres:8080/music (thuisnetwerk)
+Use http:// and a home network address	Gebruik http:// en een thuisnetwerkadres
+%d added   %d updated   %d removed	%d nieuw   %d bijgewerkt   %d weg
+Scan failed - check SD or library size	Scan mislukt - controleer de SD
+Cache full - check queue or limit	Cache vol - controleer wachtrij of limiet
+Download failed - Refresh to retry	Download mislukt - vernieuw
+NAS online	NAS online
+NAS offline	NAS offline
+Check NAS	Controleer NAS
+NAS cached	NAS (cache)
+Scanning   %d folders	Scannen   %d mappen
+Cover	Hoes
+Caching	Ophalen
+Library worker unavailable	Bibliotheek niet beschikbaar
+Check microphones on Singers	Controleer microfoons bij Zangers
+Check mics in Queue / Edit	Controleer microfoons in wachtrij
+Finding songs...	Liedjes zoeken...
+Loading preview...	Voorproefje laden...
+Preview unavailable. Press B to return.	Geen voorproefje. Druk op B.
+SD history write failed	Geschiedenis niet opgeslagen
+SD profile write failed	Profiel niet opgeslagen
+Loading song...	Liedje laden...
+Audio not found: *	Audio niet gevonden: *
+Guest 1	Gast 1
+Guest 2	Gast 2
+Guest 3	Gast 3
+Guest 4	Gast 4
+No notes found in *	Geen noten in *
+Invalid BPM in *	Ongeldige BPM in *
+Invalid or oversized chart	Songbestand ongeldig of te groot
+Touch a tile, or use Left / Right and A	Tik op een tegel, of Links/Rechts en A
