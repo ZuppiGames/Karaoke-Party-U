@@ -9,6 +9,111 @@ Karaoke Party U is unofficial homebrew. It is not affiliated with, or endorsed b
 the UltraStar Deluxe project or the authors of UltraStar. **No songs are included.** Use only
 songs you have obtained lawfully.
 
+## Download and installation
+
+**No copyrighted songs are included.** The game comes without any songs; use only songs you have
+obtained lawfully.
+
+### You need
+
+- A Wii U that already runs [Aroma](https://aroma.foryour.cafe/). Installing Aroma is not covered
+  here; follow its official instructions.
+- The Wii U GamePad and a TV.
+- An SD card formatted as **FAT32**, and a computer to copy files to it.
+- Optional: USB microphones. The GamePad microphone is used when none is plugged in.
+
+### Install
+
+1. From the **Releases** page, download `karaoke-party-u.zip` and `SHA256SUMS`. The two "source"
+   archives are not needed to play.
+2. Optional check, in Windows PowerShell: `Get-FileHash karaoke-party-u.zip`. The result must match
+   the line for that file in `SHA256SUMS` (capital letters do not matter).
+3. Turn the Wii U off and put the SD card in your computer.
+4. Extract the zip (in Windows: right-click it, **Extract All**). You get two folders, `wiiu` and
+   `songs`.
+5. Copy **those two folders** to the top level of the card. **Merge** them with folders already
+   there; never delete or replace your existing `wiiu` folder. (On a Mac, hold Option and choose
+   **Merge**.)
+
+The game must end up exactly here:
+
+```
+SD card
+├── wiiu
+│   └── apps
+│       └── karaoke-party-u
+│           ├── karaoke-party-u.wuhb
+│           └── (pictures, fonts, languages, documents, licences)
+└── songs
+    ├── README.txt
+    └── (your song folders)
+```
+
+### Start the game
+
+Put the card back, start the Wii U with Aroma and choose **Karaoke Party U** on the Wii U Menu. A
+five-page guide opens the first time; the game then opens on the song library.
+
+### Connect USB microphones
+
+Plug them into the console's USB ports, preferably before starting the game. If one is added later,
+use Settings, **Find mics** (not during a song). Each singer is given a microphone when you add a
+song to the queue. A microphone must be a standard USB audio device with 16-bit input at 16 to
+48 kHz; devices offering only 44.1 kHz do not work.
+
+### Add songs
+
+Songs must be in UltraStar format. Give each song **its own folder directly inside `songs`**:
+
+```
+songs
+└── Artist - Title
+    ├── Artist - Title.txt     (the chart, required)
+    ├── Artist - Title.mp3     (the music, required: MP3 or 16-bit WAV)
+    ├── cover.jpg              (optional)
+    └── video.mpg              (optional, MPEG-1 up to 352 x 288)
+```
+
+The file names must match the `#MP3:`, `#COVER:` and `#VIDEO:` lines in the chart. OGG, AAC and MP4
+files are not supported. More in the [user guide](USER-GUIDE.md#songs).
+
+### Offline or network songs
+
+**Offline (the normal way):** copy songs to the SD card as above. No network is needed.
+
+**Optional, from a computer or NAS on your home network** (not yet tested in this version):
+
+1. Put the song folders in a folder on that machine. Charts must be UTF-8.
+2. With Python 3, run `python nas_index.py "path/to/that/folder"` to write the song list,
+   `songs.tsv`. The script is in the zip under `wiiu/apps/karaoke-party-u/docs/`.
+3. Serve the folder over plain HTTP, for example from inside it: `python -m http.server 8080`
+4. In the game: Settings, **Songs and storage**, **Change address**, then type `http://`, the
+   server's IP address and `:8080`.
+
+Plain HTTP is not protected. Use it only on a network you trust, never over the internet. Details:
+[network library](USER-GUIDE.md#network-library).
+
+### Update
+
+1. Back up `wiiu/apps/karaoke-party-u/` (it holds your settings and scores).
+2. Copy the new zip's `wiiu` folder onto the card, merging and replacing files. Do not delete the
+   old folder first.
+
+### Uninstall
+
+Delete `wiiu/apps/karaoke-party-u/` (this removes settings and scores), and, if present,
+`wiiu/karaoke-party-u-cache/` and `wiiu/karaoke-party-u-video/`. Keep `songs` if you want your songs.
+
+### Troubleshooting
+
+- **Not on the Wii U Menu:** check that Aroma is running, the card is FAT32 and the `.wuhb` file is
+  at the path above, with no extra folder level.
+- **"No songs yet":** each song needs its own folder directly inside `songs`, with a `.txt` chart.
+- **No score:** check the singer's microphone on the **Singers** tab.
+- **Crackling:** turn **TV vocals** off in the **Audio** tab.
+
+More answers: [Troubleshooting](TROUBLESHOOTING.md).
+
 ## Screenshots
 
 Captured on a Wii U from this version, with made-up demo songs and guest singers.
