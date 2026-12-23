@@ -31,8 +31,25 @@ renamed `japanese.ttf`.
 
 This software is based in part on the work of the FreeType Team.
 
-libsysbase is added to newlib's libgloss by devkitPro. Nearly all of its files carry no licence
-header of their own; confirmation of their terms is pending.
+Some of these libraries contain code by further authors, with notices of its own. Those linked into
+the program are reproduced in `embedded-notices.txt`: yuv2rgb (Adrien Descamps, BSD 3-Clause),
+SDL_qsort (Gareth McCaughan) and SDL_rotate (Andreas Schiffler) in SDL2; the XPaint GIF code (David
+Koblas, Torsten Martinsen), QOI (Dominic Szablewski, MIT), stb_image (Sean Barrett) and NanoSVG
+(Mikko Mononen) in SDL2_image; the BDF and PCF font drivers (Francesco Zappa Nardelli, Computing
+Research Labs, The Open Group and others) in FreeType; and the Mbed TLS copyright notice.
+
+### libsysbase
+
+libsysbase is added to newlib's libgloss by devkitPro. It was offered to the newlib project by Dave
+Murphy in a message of 21 May 2006 ([archived](https://ecos.sourceware.org/ml/newlib/2006/msg00451.html)). Later changes in devkitPro's newlib
+repository are by Dave Murphy, fincs, Extrems, Omega and oreo639. This is attribution, not a
+statement of who holds copyright.
+
+Neither that message nor the C files attached to it state a copyright holder or a licence. The
+build files in the same patch carry notices from Cygnus Support and the Free Software Foundation,
+which cover those files. Nearly all of the C files still carry no notice of their own, and
+confirmation of their terms is pending. devkitPro's patch, with every notice it contains, is in the
+library sources download.
 
 This product includes software developed by the University of California, Berkeley and its
 contributors.

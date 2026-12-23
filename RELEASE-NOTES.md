@@ -35,6 +35,8 @@ One console. Two singers with two USB microphones and Mii selection work. See
 
 ### Licensing
 
+- Licence notices for code bundled inside SDL2, SDL2_image and FreeType were added to the
+  download on 23 December 2026. The program itself is unchanged.
 - **libsysbase licensing clarification is pending.** No licence violation or incompatibility has
   been established. See [THIRD-PARTY-IMPACT.md](THIRD-PARTY-IMPACT.md).
 

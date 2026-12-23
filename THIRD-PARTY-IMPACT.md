@@ -75,6 +75,9 @@ the GPL (`assets/branding/LICENSE.md`). Modified versions must replace them.
 
 1. **libsysbase: licensing clarification pending.** Most of its files, added to newlib by devkitPro,
    carry no licence header. Clarification of its terms and any required notices is to be sought from
-   devkitPro. No licence violation or incompatibility has been established.
+   devkitPro. No licence violation or incompatibility has been established. Supporting record: Dave
+   Murphy's [submission of libsysbase to the newlib list, 21 May 2006](https://ecos.sourceware.org/ml/newlib/2006/msg00451.html). It shows who offered
+   the code and that it was offered for inclusion in newlib. It states no licence for the C files, so
+   it does not settle the question.
 2. The source of the declarations of two undocumented USB functions and of their data structure in
    `source/usb.c` is not recorded.
