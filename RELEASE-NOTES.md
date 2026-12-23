@@ -29,6 +29,15 @@ One console. Two singers with two USB microphones and Mii selection work. See
 - **Intermittent audible crackling when TV vocal monitoring is enabled.** Monitoring is off by
   default. If you turn it on and hear crackling, turn it off again in the Audio tab.
 
+### Minor cosmetic bug
+
+- The title on the TV's waiting screen can be cut off ("Karaoke Par..."). A fix is planned for Beta 2.
+
+### Licensing
+
+- **libsysbase licensing clarification is pending.** No licence violation or incompatibility has
+  been established. See [THIRD-PARTY-IMPACT.md](THIRD-PARTY-IMPACT.md).
+
 ### Not in this version
 
 - Importing portraits for Miis that do not belong to a console account.

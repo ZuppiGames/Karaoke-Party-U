@@ -9,6 +9,20 @@ Karaoke Party U is unofficial homebrew. It is not affiliated with, or endorsed b
 the UltraStar Deluxe project or the authors of UltraStar. **No songs are included.** Use only
 songs you have obtained lawfully.
 
+## Screenshots
+
+Captured on a Wii U from this version, with made-up demo songs and guest singers.
+
+![Two guests singing: notes, lyrics, pitch trails and scores on the TV](docs/screenshots/two-players.png)
+
+*Two singers on the TV: notes, lyrics, each voice's pitch trail and score.*
+
+| | |
+|---|---|
+| ![Karaoke Party U title screen](docs/screenshots/title.png)<br>*Title screen.* | ![Song chooser on the TV](docs/screenshots/library-tv.png)<br>*Choosing a song, as shown on the TV.* |
+| ![Welcome guide on the GamePad](docs/screenshots/welcome.png)<br>*The first-launch guide on the GamePad.* | ![Language choice on the GamePad](docs/screenshots/language.png)<br>*Nine languages to choose from.* |
+| ![Song library on the GamePad](docs/screenshots/library-gamepad.png)<br>*The song library on the GamePad.* | ![Audio controls on the GamePad](docs/screenshots/audio.png)<br>*Audio controls. TV vocals are off by default.* |
+
 ## Compatibility
 
 | Setup | Status |
@@ -48,6 +62,8 @@ Details and everything not yet tested: [what has been verified](USER-GUIDE.md#wh
 
 - Intermittent audible crackling when TV vocal monitoring is enabled. Monitoring is off by default
   and off again each time the game starts. Workaround: in the Audio tab, **TV vocals**, **Turn off**.
+- Cosmetic: the title on the TV's waiting screen can be cut off ("Karaoke Par..."). A fix is planned
+  for Beta 2.
 - Four-player singing, including with SingStar USB adapters, is experimental and not fully hardware
   validated.
 

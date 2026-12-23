@@ -46,7 +46,8 @@ treated as unproven.
 | Singing with the GamePad microphone | Not yet tested in this version |
 | Duets, network library, choosing another songs folder | Not yet tested in this version |
 | Other languages, including Japanese | Not yet tested on a console |
-| Installing by copying to the card as described below; starting from the Wii U Menu | Not yet tested |
+| Starting from the Wii U Menu | Works |
+| Installing by copying to the card as described below | Not yet tested |
 | Long sessions, unplugging microphones | Not yet tested |
 
 Earlier development builds, not this one, produced sound and scores with two Logitech USB
@@ -63,8 +64,6 @@ microphones (USB ID 046d:0a03) and one SingStar USB adapter (USB ID 1415:0000).
 4. The game is then in `wiiu/apps/karaoke-party-u/`.
 5. Put the card back, start the Wii U with Aroma, and choose **Karaoke Party U** on the Wii U Menu.
 
-<!-- screenshot: Wii U Menu icon -->
-
 ## First launch
 
 A five-page guide opens the first time:
@@ -78,8 +77,6 @@ A five-page guide opens the first time:
 5. **Ready to sing.**
 
 A goes to the next page and B goes back. Open it again from Settings, **Guide and language**.
-
-<!-- screenshot: guide, songs page -->
 
 ## Songs
 
@@ -170,8 +167,6 @@ singer card you can touch:
 - the level meter, to change that microphone's sensitivity;
 - the colour, to change it.
 
-<!-- screenshot: Singers tab -->
-
 ## Playing
 
 ### Main menu
@@ -209,9 +204,6 @@ kept when you leave the game.
 
 Use the bar at the bottom of the GamePad to pause, skip or stop. A duet chart first asks each
 singer to choose a part.
-
-<!-- screenshot: TV during a song -->
-<!-- screenshot: TV results -->
 
 ## Controls
 
@@ -343,6 +335,7 @@ console's internal memory.
 
 - **Intermittent audible crackling when TV vocal monitoring is enabled.** Monitoring is off by
   default. Workaround: disable TV vocals in the Audio tab (**TV vocals**, **Turn off**).
+- Cosmetic: the title on the TV's waiting screen can be cut off. A fix is planned for Beta 2.
 - Four-player singing, including with SingStar USB adapters, is experimental and not fully hardware
   validated.
 - Translations are provisional.

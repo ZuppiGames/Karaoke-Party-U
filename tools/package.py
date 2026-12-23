@@ -25,6 +25,10 @@ for name in ("README.md", "QUICK-START.md", "USER-GUIDE.md", "TROUBLESHOOTING.md
              "CONTRIBUTING.md", "THIRD-PARTY-IMPACT.md", "RELEASE-NOTES.md"):
     shutil.copyfile(ROOT / name, APP / "docs" / name)
 shutil.copyfile(ROOT / "tools" / "nas_index.py", APP / "docs" / "nas_index.py")
+shutil.copytree(ROOT / "docs" / "screenshots", APP / "docs" / "screenshots")
+# In the zip the README sits beside the screenshots folder, not above "docs".
+readme = APP / "docs" / "README.md"
+readme.write_bytes(readme.read_bytes().replace(b"(docs/screenshots/", b"(screenshots/"))
 # The game loads its own art by these names.
 for name in ("stage", "wordmark", "icon256"):
     shutil.copyfile(ROOT / "assets" / "branding" / f"{name}.png", APP / f"zuppi-{name}.png")

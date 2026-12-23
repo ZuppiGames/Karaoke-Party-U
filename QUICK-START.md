@@ -35,9 +35,6 @@ The music file's name must match the `#MP3:` line inside the chart.
 2. Choose **Karaoke Party U** on the Wii U Menu.
 3. The guide opens the first time: pick your language and follow the five pages.
 
-<!-- screenshot: Wii U Menu icon -->
-<!-- screenshot: guide, language page -->
-
 ## 4. Sing
 
 1. The game opens on the song library. (From the main menu, touch **Sing** to get there.)
@@ -47,8 +44,5 @@ The music file's name must match the `#MP3:` line inside the chart.
 4. Touch **Start**.
 
 Point the GamePad microphone, or your USB microphone, at your mouth and follow the notes on the TV.
-
-<!-- screenshot: Who's singing -->
-<!-- screenshot: TV during a song -->
 
 More: [User guide](USER-GUIDE.md) and [Troubleshooting](TROUBLESHOOTING.md).
