@@ -208,7 +208,8 @@ The program is GPL-2.0-or-later (see `LICENSE` and `COPYRIGHT.md`). It is derive
 and fonts are credited in `THIRD-PARTY-NOTICES.md`. The Zuppi Games name and mascot are licensed
 separately (`assets/branding/LICENSE.md`).
 
-The source of each release is this repository at the matching tag. The sources of the linked
+The source of each release is this repository at the matching tag (for the current downloads,
+`v1.0.0-beta.1-r1`, a documentation-only packaging revision of 1.0.0-beta.1). The sources of the linked
 libraries are published next to each release. See [THIRD-PARTY-IMPACT.md](THIRD-PARTY-IMPACT.md)
 for how this project relates to the projects it uses.
 

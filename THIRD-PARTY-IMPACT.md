@@ -79,5 +79,15 @@ the GPL (`assets/branding/LICENSE.md`). Modified versions must replace them.
    Murphy's [submission of libsysbase to the newlib list, 21 May 2006](https://ecos.sourceware.org/ml/newlib/2006/msg00451.html). It shows who offered
    the code and that it was offered for inclusion in newlib. It states no licence for the C files, so
    it does not settle the question.
-2. The source of the declarations of two undocumented USB functions and of their data structure in
-   `source/usb.c` is not recorded.
+2. **USB declarations** (`UhsSetInterface`, `UhsSubmitIsocRequest` and the isochronous packet
+   structure in `source/usb.c`). Development records show no outside source for them. Searches of
+   public web pages and headers found the function names but no declarations. They were written on
+   21 December 2026 with an AI coding assistant, from an analysis of how the console's own USB
+   library handles the arguments, and then corrected by testing on hardware. No Nintendo code is
+   included in this project.
+
+   Limits of that finding:
+   - This was not a clean-room process: the same assistant read the analysis and wrote the code.
+   - It cannot be ruled out that the assistant drew on material from its training.
+   - The meaning of the fields rests on behaviour observed on one console.
+   - It is a record of sources, not legal advice. No legal review has been done.

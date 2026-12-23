@@ -1,5 +1,18 @@
 # Release notes
 
+## Packaging revision r1 of 1.0.0-beta.1 (23 December 2026)
+
+Documentation and licence notices only. **The game program is identical to 1.0.0-beta.1**, so if you
+have installed it there is nothing to redo.
+
+- Added the notices of code bundled inside SDL2, SDL2_image and FreeType, and the Mbed TLS copyright
+  notice (`embedded-notices.txt`).
+- Added attribution and the 2006 submission record for libsysbase.
+- Described where the USB declarations came from.
+
+The source archive of this revision matches the tag `v1.0.0-beta.1-r1`. The earlier tag
+`v1.0.0-beta.1` has not been moved and still marks the first publication.
+
 ## 1.0.0-beta.1 (Public Beta 1)
 
 The first public version of Karaoke Party U by Zuppi Games, a karaoke game for the Wii U derived
@@ -35,8 +48,6 @@ One console. Two singers with two USB microphones and Mii selection work. See
 
 ### Licensing
 
-- Licence notices for code bundled inside SDL2, SDL2_image and FreeType were added to the
-  download on 23 December 2026. The program itself is unchanged.
 - **libsysbase licensing clarification is pending.** No licence violation or incompatibility has
   been established. See [THIRD-PARTY-IMPACT.md](THIRD-PARTY-IMPACT.md).
 
